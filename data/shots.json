@@ -708,7 +708,7 @@
   },
   "c16-018": {
     "url": "https://shuibo.mianbaoai.com/",
-    "attempted": "2026-12-24T07:09:22.078Z",
+    "attempted": "2026-12-24T08:00:00.974Z",
     "status": "failed",
     "reason": "blocked"
   },
@@ -756,7 +756,7 @@
   },
   "c16-003": {
     "url": "https://the-last-warmth.vercel.app/",
-    "attempted": "2026-12-24T07:09:41.612Z",
+    "attempted": "2026-12-24T07:59:56.795Z",
     "status": "failed",
     "reason": "HTTP 429"
   },
@@ -1071,9 +1071,9 @@
   },
   "c13-015": {
     "url": "https://rick-and-morty-game-ten.vercel.app/",
-    "attempted": "2026-12-24T07:13:16.654Z",
+    "attempted": "2026-12-24T07:59:57.022Z",
     "status": "failed",
-    "reason": "unreachable"
+    "reason": "HTTP 402"
   },
   "c13-010": {
     "url": "https://monaco-riviera-time-trial.brainy-rice-4552.chatgpt.site/",
@@ -1085,7 +1085,7 @@
   },
   "c13-008": {
     "url": "https://x3js.com/creations/cold-signal",
-    "attempted": "2026-12-24T07:13:25.788Z",
+    "attempted": "2026-12-24T07:59:57.300Z",
     "status": "failed",
     "reason": "HTTP 403"
   },

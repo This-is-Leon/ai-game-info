@@ -1,0 +1,27 @@
+---
+import type { DirectoryItem } from "../lib/types";
+import { ExternalLink } from "lucide-react";
+const { item } = Astro.props as { item: DirectoryItem };
+const names: Record<string, string> = {
+  "x.com": "作者原帖",
+  "github.com": "GitHub 记录",
+  "momozi1996.github.io": "MOMOZI 游戏厅",
+  "www.evalcases.com": "EvalCases",
+};
+---
+
+<div class="sources">
+  <p>
+    收录于 {item.added} {item.published && " · 发布于 " + item.published} ·
+    本站首次发现 {item.discovered.slice(0, 10)} · 来源检查{" "}
+    {item.checked.slice(0, 10)}
+  </p>
+  <div>
+    {item.links.map((l) => (
+      <a href={l.url} target="_blank" rel="noopener noreferrer nofollow">
+        {names[new URL(l.url).hostname] || new URL(l.url).hostname}
+        <ExternalLink size={14} />
+      </a>
+    ))}
+  </div>
+</div>

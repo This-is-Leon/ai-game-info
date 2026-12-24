@@ -1,0 +1,113 @@
+---
+import {
+  House,
+  Gamepad2,
+  MessageSquareText,
+  Heart,
+  Search,
+  Clock3,
+  ArrowUpRight,
+} from "lucide-react";
+import { toPublic as link, updated } from "../lib/catalog";
+import "../styles/site.css";
+interface Props {
+  title: string;
+  current?: string;
+  description?: string;
+  visit?: string;
+  noindex?: boolean;
+}
+const {
+  title,
+  current = "",
+  description = "开玩岛收录 GPT-6.3 Astra 与 Claude Opus 5.6 制作的 AI 游戏和开发提示词。发现新作、试玩原作、收藏开发灵感。",
+  visit,
+  noindex,
+} = Astro.props;
+const nav = [
+  ["", "首页", House],
+  ["games", "游戏库", Gamepad2],
+  ["prompts", "提示词库", MessageSquareText],
+  ["saved", "我的收藏", Heart],
+] as const;
+const full = title + " · 开玩岛";
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#ff5145" />
+    <title>{full}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:title" content={full} />
+    <meta property="og:description" content={description} />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <link rel="icon" href={link("art/logo.svg")} type="image/svg+xml" />
+  </head>
+  <body data-visit-page={visit}>
+    <header class="top">
+      <div class="wrap topInner">
+        <a class="brand" href={link()} aria-label="开玩岛首页">
+          <img src={link("art/logo.svg")} width="48" height="44" alt="" />
+          开玩岛
+        </a>
+        <nav aria-label="主导航">
+          {nav.map(([id, label, Icon]) => (
+            <a
+              href={link(id ? id + "/" : "")}
+              aria-current={current === id ? "page" : undefined}
+            >
+              <Icon size={19} strokeWidth={2.5} />
+              {label}
+            </a>
+          ))}
+        </nav>
+        <form class="searchTop" action={link("search/")} role="search">
+          <button aria-label="搜索">
+            <Search size={19} />
+          </button>
+          <input
+            name="q"
+            type="search"
+            placeholder="搜索游戏、提示词"
+            aria-label="搜索游戏、提示词"
+          />
+          <kbd>/</kbd>
+        </form>
+      </div>
+    </header>
+    <main class="wrap">
+      <slot />
+    </main>
+    <footer>
+      <div class="wrap">
+        <div>
+          <a href={link()} class="brand">
+            <img width="34" height="32" alt="" src={link("art/logo.svg")} />
+            开玩岛
+          </a>
+          <span>独立 AI 游戏与提示词图鉴</span>
+        </div>
+        <div>
+          <span>
+            <Clock3 size={14} /> 更新于 {updated.slice(0, 10)}
+          </span>
+          <a href={link("about/")}>收录说明</a>
+          <a
+            href="https://github.com/This-is-Leon/ai-game-info/issues/new"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            纠错与下架 <ArrowUpRight size={14} />
+          </a>
+        </div>
+      </div>
+    </footer>
+    <div role="status" id="notice"></div>
+    <script src="../lib/actions.ts"></script>
+  </body>
+</html>

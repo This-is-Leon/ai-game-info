@@ -1,0 +1,68 @@
+name: Update and publish Kaiwan Island
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/configure-pages@v5
+        id: pages
+      - run: npm ci
+      - name: Collect changes and reuse known-good data on partial failure
+        if: github.event_name != 'push'
+        run: npm run sync
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Report source health
+        if: always() && github.event_name != 'push'
+        run: |
+          node -e 'for(const r of require("./data/cache/last-run.json").report)console.log("- " + r.source + " " + r.state)' >> "$GITHUB_STEP_SUMMARY"
+      - run: npm test
+      - run: npm run check
+      - run: npm run build
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}/
+      - name: Keep the last validated snapshot
+        if: github.event_name != 'push'
+        run: |
+          git add -- data/catalog.json data/feeds.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh the public game and prompt index"
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

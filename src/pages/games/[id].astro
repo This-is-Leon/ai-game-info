@@ -1,0 +1,92 @@
+---
+import { games, promptCards, toPublic as link } from "../../lib/catalog";
+import type { Game } from "../../lib/types";
+import { cover } from "../../lib/view";
+import Layout from "../../components/Layout.astro";
+import Sources from "../../components/Sources.astro";
+import { Grid, Save, Badge } from "../../components/Cards";
+import { ArrowLeft, Play, ExternalLink } from "lucide-react";
+export const getStaticPaths = () =>
+  games.map((g) => ({ params: { id: g.id }, props: { g } }));
+const { g } = Astro.props as { g: Game };
+const related = promptCards.filter((p) => g.promptIds.includes(p.id));
+const more = games
+  .filter((i) => i.genre === g.genre && i.id !== g.id)
+  .slice(0, 4);
+---
+
+<Layout title={g.title} description={g.summary} current="games" visit={g.id}>
+  <a class="back" href={link("games/")}>
+    <ArrowLeft size={17} /> 游戏库
+  </a>
+  <article class="detail gameDetail">
+    <div class="poster">
+      <img
+        src={g.image || cover(g)}
+        alt={g.title}
+        data-fallback={cover(g)}
+        referrerpolicy="no-referrer"
+        width="600"
+        height="350"
+      />
+      <small>
+        {g.image ? "识别用截图来自 MOMOZI，版权归原作者" : "开玩岛分类插画"}
+      </small>
+    </div>
+    <div class="desc">
+      <Badge model={g.model} />
+      <h1>{g.shortTitle || g.title}</h1>
+      {g.shortTitle && <p>{g.title}</p>}
+      <div class="by">
+        {g.author} · {g.role}
+      </div>
+      <p>{g.summary}</p>
+      <div class="tags">
+        {[...new Set([g.genre, ...g.tags])].map((t) => (
+          <span>{t}</span>
+        ))}
+      </div>
+      <div class="actions">
+        <a
+          class="primary"
+          target="_blank"
+          rel="noopener noreferrer nofollow"
+          href={g.url}
+        >
+          <Play size={19} fill="white" />
+          立即试玩
+          <ExternalLink size={16} />
+        </a>
+        <Save id={g.id} large />
+      </div>
+      <small>
+        原站 {new URL(g.url).hostname} · 来源标注{g.status}
+        {g.status === "页面可访问" ? "，未验证实际玩法" : ""}
+      </small>
+    </div>
+    <Sources item={g} />
+  </article>
+  <section class="shelf">
+    <div class="sectionTitle">
+      <h2>关联提示词</h2>
+    </div>
+    {related.length ? (
+      <Grid items={related} />
+    ) : (
+      <p class="quiet">
+        暂未找到可核实的制作指令。
+        <a href={link("prompts/?model=" + encodeURIComponent(g.model))}>
+          查看同模型提示词 →
+        </a>
+      </p>
+    )}
+  </section>
+  {more.length > 0 && (
+    <section class="shelf">
+      <div class="sectionTitle">
+        <h2>其他{g.genre}游戏</h2>
+      </div>
+      <Grid items={more} />
+    </section>
+  )}
+</Layout>

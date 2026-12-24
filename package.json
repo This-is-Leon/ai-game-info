@@ -1,0 +1,45 @@
+{
+  "name": "ai-game-info",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24.14.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "sync": "tsx scripts/sync.ts",
+    "validate": "tsx scripts/validate.ts",
+    "build": "npm run validate && astro build",
+    "preview": "astro preview",
+    "test": "tsx --test tests/*.test.ts",
+    "check": "astro check",
+    "smoke": "tsx tests/smoke.ts"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.11",
+    "astro": "^7.5.3",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "puppeteer-core": "^26.3.0",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "7.0.0",
+      "css-what": "8.1.0",
+      "domutils": "4.1.2"
+    }
+  }
+}

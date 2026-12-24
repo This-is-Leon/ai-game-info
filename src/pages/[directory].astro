@@ -1,0 +1,31 @@
+---
+import Layout from "../components/Layout.astro";
+import Library from "../components/Library";
+import { games, promptCards, updated } from "../lib/catalog";
+export function getStaticPaths() {
+  return ["games", "prompts", "saved", "search"].map((directory) => ({
+    params: { directory },
+  }));
+}
+const mode = Astro.params.directory as "games" | "prompts" | "saved" | "search";
+const title = {
+  games: "游戏库",
+  prompts: "提示词库",
+  saved: "我的收藏",
+  search: "全站搜索",
+}[mode];
+const items =
+  mode === "games"
+    ? games
+    : mode === "prompts"
+      ? promptCards
+      : [...games, ...promptCards];
+---
+
+<Layout
+  title={title}
+  current={mode}
+  noindex={mode === "saved" || mode === "search"}
+>
+  <Library client:load mode={mode} items={items} today={updated.slice(0, 10)} />
+</Layout>

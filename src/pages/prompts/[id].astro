@@ -1,0 +1,79 @@
+---
+import Layout from "../../components/Layout.astro";
+import { games, prompts, toPublic as link } from "../../lib/catalog";
+import { Grid, Save, Badge } from "../../components/Cards";
+import Sources from "../../components/Sources.astro";
+import type { Prompt } from "../../lib/types";
+import { ArrowLeft, Copy, ExternalLink } from "lucide-react";
+export const getStaticPaths = () =>
+  prompts.map((p) => ({ params: { id: p.id }, props: { p } }));
+const { p } = Astro.props as { p: Prompt };
+const related = games.filter((g) => p.gameIds.includes(g.id));
+const full = p.rounds.every((r) => r.text);
+---
+
+<Layout title={p.title} description={p.summary} current="prompts" visit={p.id}>
+  <div class="reader">
+    <a class="back" href={link("prompts/")}>
+      <ArrowLeft size={17} /> 提示词库
+    </a>
+    <article class="detail">
+      <div class="row">
+        <Badge model={p.model} />
+        <Save id={p.id} large />
+      </div>
+      <h1>{p.title}</h1>
+      <div class="by">
+        {p.author} · {p.language} · {p.kind} · {p.rounds.length} 条指令
+      </div>
+      <p>{p.summary}</p>
+      {full && p.rounds.length > 1 && (
+        <button class="primary" data-copy=".promptText">
+          <Copy size={17} />
+          复制整组
+        </button>
+      )}
+      {!full && (
+        <p class="hint">未确认转载许可的指令只展示索引，可到作者原帖阅读。</p>
+      )}
+      {p.rounds.map((r, i) => (
+        <section class="round">
+          <h2>{p.rounds.length > 1 ? r.label : r.format}</h2>
+          <div class="row">
+            <span>
+              {p.rounds.length > 1 ? r.format : ""}{" "}
+              {r.basis?.startsWith("MIT") && (
+                <a href={link("eat-everything-license.txt")}>MIT 授权</a>
+              )}
+            </span>
+            <div>
+              <a
+                href={r.url}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+              >
+                查看原文 <ExternalLink size={14} />
+              </a>
+              {r.text && (
+                <button class="copy" data-copy={"#text-" + i}>
+                  <Copy size={15} />
+                  复制
+                </button>
+              )}
+            </div>
+          </div>
+          {r.text && <pre class="promptText" id={"text-" + i}>{r.text}</pre>}
+        </section>
+      ))}
+      <Sources item={p} />
+    </article>
+    {related.length > 0 && (
+      <section class="shelf">
+        <div class="sectionTitle">
+          <h2>关联游戏</h2>
+        </div>
+        <Grid items={related} />
+      </section>
+    )}
+  </div>
+</Layout>

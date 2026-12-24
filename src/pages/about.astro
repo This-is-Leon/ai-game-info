@@ -1,0 +1,67 @@
+---
+import Layout from "../components/Layout.astro";
+import feeds from "../../data/feeds.json";
+const labels: Record<string, string> = {
+  arcade: "MOMOZI AI 游戏厅",
+  repository: "原始游戏索引",
+  "eval-astra": "EvalCases · Astra",
+  "eval-opus": "EvalCases · Opus",
+  github: "GitHub 项目搜索",
+};
+---
+
+<Layout title="收录说明" current="about">
+  <article class="detail reader about">
+    <h1>关于开玩岛</h1>
+    <p>
+      开玩岛是一份独立的社区游戏图鉴。我们整理 GPT-6.3 Astra 与 Claude Opus 5.6
+      参与制作的浏览器游戏和公开开发提示词。模型归属依据作者声明和来源记录。
+    </p>
+    <h2>收录与更新</h2>
+    <p>
+      每天北京时间 09:17
+      计划更新。收录日期取自来源，首次发现和检查日期记录本站采集时间。某一来源暂时不可用时，沿用上次成功的数据。
+    </p>
+    {feeds.map((f) => (
+      <p>
+        {labels[f.source]} · 最近成功检查 {f.checked.slice(0, 10)}
+      </p>
+    ))}
+    <h2>试玩与隐私</h2>
+    <p>
+      游戏由原作者托管。来源报告成功试玩的标为已确认可玩，仅确认页面响应的标为页面可访问。外站内容可能变化，遇到可疑登录、下载或付费要求请关闭页面。收藏与最近浏览只保存在当前浏览器。
+    </p>
+    <h2>来源与署名</h2>
+    <p>
+      游戏索引和介绍经筛选、分类和整理，来自{" "}
+      <a href="https://github.com/momozi1996/awesome-gpt-6.3-astra-games">
+        MOMOZI 原仓库
+      </a>
+      ，适用{" "}
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+      。部分卡片引用{" "}
+      <a href="https://momozi1996.github.io/ai-games/">原站识别截图</a>
+      ，版权归原作者。未引用截图的卡片用本站分类插画。
+    </p>
+    <p>
+      补充线索来自 EvalCases 的{" "}
+      <a href="https://github.com/evalcases/awesome-gpt-6-3-astra-cases">
+        Astra
+      </a>{" "}
+      与{" "}
+      <a href="https://github.com/evalcases/awesome-claude-opus-5-6-cases">
+        Opus
+      </a>{" "}
+      案例库及 GitHub
+      公开项目。作品和提示词归作者所有。可复制内容限作者分享的复用模板及有许可依据的原文。
+    </p>
+    <h2>纠错与下架</h2>
+    <p>
+      请在{" "}
+      <a href="https://github.com/This-is-Leon/ai-game-info/issues/new">
+        项目反馈页
+      </a>{" "}
+      提交条目网址及说明，请勿填写敏感信息。
+    </p>
+  </article>
+</Layout>

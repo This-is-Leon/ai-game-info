@@ -165,9 +165,10 @@
       "discovered": "2026-12-24T06:06:31.546Z",
       "url": "https://istanbul.creavit.studio",
       "tags": [
-        "浏览器"
+        "模拟",
+        "交通"
       ],
-      "summary": "@aslanon 使用 Claude Opus 5.6 制作的浏览器游戏。玩法与操作见作者原帖。",
+      "summary": "在清晨的大桥上体验早高峰车流。",
       "status": "页面可访问",
       "links": [
         {
@@ -180,9 +181,10 @@
         }
       ],
       "type": "game",
-      "genre": "休闲",
+      "genre": "模拟",
       "role": "参与制作",
-      "promptIds": []
+      "promptIds": [],
+      "shortTitle": "晨间大桥"
     },
     {
       "id": "eval-opus-655e6261ff62620a",

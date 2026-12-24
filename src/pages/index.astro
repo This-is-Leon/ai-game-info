@@ -1,109 +1,79 @@
 ---
 import Layout from "../components/Layout.astro";
-import { Grid } from "../components/Cards";
-import { games, picks, promptCards, toPublic as link } from "../lib/catalog";
-import { href } from "../lib/view";
-import { models } from "../lib/types";
+import FeaturedCarousel from "../components/FeaturedCarousel";
+import { Grid, GameCard } from "../components/Cards";
 import {
-  Dices,
-  ChevronRight,
-  Gamepad2,
-  Star,
-  Flame,
-  ArrowUpRight,
-  MessageSquareText,
-  Sparkles,
-  Asterisk,
-} from "lucide-react";
-const random = games
-  .filter((g) => g.status === "已确认可玩" || g.status === "页面可访问")
-  .map(href);
-const featured = promptCards.filter((p) => p.copyable).slice(0, 3);
+  picks,
+  newest,
+  weekly,
+  promptCards,
+  games,
+  toPublic as link,
+} from "../lib/catalog";
+import { gen } from "../lib/view";
+import { models } from "../lib/types";
+import { ArrowUpRight, ChevronRight } from "lucide-react";
+const featured = promptCards
+  .filter(
+    (p) =>
+      p.copyable &&
+      p.gameIds.every(
+        (id) => ![...picks, ...weekly, ...newest].some((g) => g.id === id),
+      ),
+  )
+  .slice(0, 3);
 ---
 
 <Layout title="发现 AI 游戏与提示词">
-  <section class="hero">
-    <img
-      class="horizon"
-      src={link("art/island.svg")}
-      alt="挥手的小机器人在海岛上空跳跃"
-      fetchpriority="high"
-      width="1240"
-      height="330"
-    />
-    <div class="heroCopy">
-      <h1>
-        今天玩点什么<span>？</span>
-      </h1>
-      <p>探索 AI 创造的游戏，发现好用的提示词。</p>
-      <div class="heroBtns">
-        <a href={link("games/")} class="primary">
-          <Gamepad2 size={23} strokeWidth={2.6} />
-          逛逛游戏库
-        </a>
-        <button class="secondary" data-random={JSON.stringify(random)}>
-          <Dices size={22} strokeWidth={2.5} />
-          随机玩一个
-        </button>
-      </div>
-    </div>
-  </section>
-  <section class="shelf">
+  <FeaturedCarousel client:load items={picks} />
+  <section class="shelf latest">
     <div class="sectionTitle">
-      <h2>
-        <Star className="star" fill="#ffcf32" />
-        编辑精选
-      </h2>
+      <h2>最新上岛</h2>
+      <div class="modelShortcuts">
+        {models.map((m) => (
+          <a href={link("games/?model=" + encodeURIComponent(m))}>{m}</a>
+        ))}
+      </div>
       <a href={link("games/")}>
         全部游戏 <ChevronRight />
       </a>
     </div>
-    <Grid items={picks.slice(0, 4)} priority={true} />
+    <Grid items={newest} />
+  </section>
+  <section class="shelf weekly">
+    <div class="sectionTitle">
+      <img
+        src={link("art/fei-wave.svg")}
+        alt="小绯推荐"
+        width="54"
+        height="64"
+        loading="lazy"
+      />
+      <h2>本周值得玩</h2>
+    </div>
+    <div class="grid thirds">
+      {weekly.map((g) => (
+        <GameCard item={g} reason={g.recommendation} />
+      ))}
+    </div>
   </section>
   <section class="shelf">
     <div class="sectionTitle">
-      <h2>
-        <Flame className="hot" fill="#ff7545" />
-        最新收录
-      </h2>
-      <a href={link("games/")}>
-        查看更多 <ChevronRight />
-      </a>
+      <h2>按玩法探索</h2>
     </div>
-    <Grid items={games.slice(0, 8)} />
-  </section>
-  <section class="shelf">
-    <div class="sectionTitle">
-      <h2>
-        <Sparkles className="blue" fill="#69c6ff" />
-        模型专区
-      </h2>
-    </div>
-    <div class="models">
-      {models.map((model, i) => (
-        <a
-          class={i ? "claude" : "gpt"}
-          href={link("games/?model=" + encodeURIComponent(model))}
-        >
-          <span>{i ? <Asterisk /> : <Sparkles />}</span>
-          <div>
-            <h3>{model}</h3>
-            <p>
-              {games.filter((g) => g.model === model).length} 款游戏 ·{" "}
-              {promptCards.filter((p) => p.model === model).length} 组提示词
-            </p>
-          </div>
-          <ArrowUpRight />
+    <div class="genres">
+      {gen.map((name) => (
+        <a href={link("games/?genre=" + encodeURIComponent(name))}>
+          {name}
+          <span>{games.filter((g) => g.genre === name).length}</span>
+          <ArrowUpRight size={15} />
         </a>
       ))}
     </div>
   </section>
   <section class="shelf">
     <div class="sectionTitle">
-      <h2>
-        <MessageSquareText className="blue" />
-        实用提示词
-      </h2>
+      <h2>提示词精选</h2>
       <a href={link("prompts/")}>
         提示词库 <ChevronRight />
       </a>

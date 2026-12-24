@@ -1,0 +1,2465 @@
+{
+  "c7-008": {
+    "url": "https://neko-rush.nuon9951.chatgpt.site/",
+    "attempted": "2026-12-24T07:04:15.896Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 97,
+    "taken": "2026-12-24T07:04:15.896Z"
+  },
+  "c7-011": {
+    "url": "https://skybound.apps.grok.bot/",
+    "attempted": "2026-12-24T07:04:21.367Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 111,
+    "taken": "2026-12-24T07:04:21.367Z"
+  },
+  "c7-019": {
+    "url": "https://yuguang-islands.pages.dev/",
+    "attempted": "2026-12-24T07:04:27.644Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 112,
+    "taken": "2026-12-24T07:04:27.644Z"
+  },
+  "c5-012": {
+    "url": "https://pocketatlas.vercel.app/play",
+    "attempted": "2026-12-24T07:36:10.167Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 67,
+    "taken": "2026-12-24T07:36:10.167Z"
+  },
+  "c6-014": {
+    "url": "https://vesperborn.vercel.app/",
+    "attempted": "2026-12-24T07:04:29.546Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 107,
+    "taken": "2026-12-24T07:04:29.546Z"
+  },
+  "c6-003": {
+    "url": "https://bonbon-rally.vercel.app/",
+    "attempted": "2026-12-24T07:36:28.827Z",
+    "status": "ready",
+    "reason": "checked-frame-2",
+    "score": 133,
+    "taken": "2026-12-24T07:36:27.609Z"
+  },
+  "c3-020": {
+    "url": "https://games.algobear.ai/veyra",
+    "attempted": "2026-12-24T07:04:44.018Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 101,
+    "taken": "2026-12-24T07:04:44.018Z"
+  },
+  "c4-010": {
+    "url": "https://sites.uravation.com/shibuya-afterglow",
+    "attempted": "2026-12-24T07:36:27.566Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 101,
+    "taken": "2026-12-24T07:36:27.566Z"
+  },
+  "c3-017": {
+    "url": "https://hollow-wake.tokengremlin.chatgpt.site/",
+    "attempted": "2026-12-24T07:36:10.811Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c2-017": {
+    "url": "https://blacktide.ododo1981.chatgpt.site",
+    "attempted": "2026-12-24T07:36:11.374Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c3-006": {
+    "url": "https://frostline-snow-chase.iamsonic-huang.chatgpt.site",
+    "attempted": "2026-12-24T07:04:59.984Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 106,
+    "taken": "2026-12-24T07:04:59.984Z"
+  },
+  "c3-018": {
+    "url": "https://shuto-edenfall.tokengremlin.chatgpt.site/",
+    "attempted": "2026-12-24T07:05:01.154Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 110,
+    "taken": "2026-12-24T07:05:01.154Z"
+  },
+  "c2-009": {
+    "url": "https://kevintngo.github.io/keyboard-skies/",
+    "attempted": "2026-12-24T07:37:35.506Z",
+    "status": "ready",
+    "reason": "checked-frame-7",
+    "taken": "2026-12-24T07:37:35.471Z"
+  },
+  "c1-010": {
+    "url": "https://moonpaws-northern-forest.alina3am.chatgpt.site",
+    "attempted": "2026-12-24T07:05:11.771Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 84,
+    "taken": "2026-12-24T07:05:11.771Z"
+  },
+  "c1-004": {
+    "url": "https://emberfall-hollow-playtest.openai.chatgpt.site",
+    "attempted": "2026-12-24T07:05:19.884Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 105,
+    "taken": "2026-12-24T07:05:19.884Z"
+  },
+  "c1-009": {
+    "url": "https://play.blcnyy.dev/whisker-bay",
+    "attempted": "2026-12-24T07:05:20.534Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 109,
+    "taken": "2026-12-24T07:05:20.534Z"
+  },
+  "c2-012": {
+    "url": "https://stillwater-aquarium.vercel.app",
+    "attempted": "2026-12-24T07:05:21.487Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 103,
+    "taken": "2026-12-24T07:05:21.487Z"
+  },
+  "c2-002": {
+    "url": "https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site",
+    "attempted": "2026-12-24T07:05:25.783Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 112,
+    "taken": "2026-12-24T07:05:25.783Z"
+  },
+  "eval-opus-db8ea29ae32220b3": {
+    "url": "https://trapitos-ba.vercel.app/",
+    "attempted": "2026-12-24T07:05:37.282Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 112,
+    "taken": "2026-12-24T07:05:37.282Z"
+  },
+  "c1-001": {
+    "url": "https://spawn.co/@mattshumer/aftershock",
+    "attempted": "2026-12-24T07:05:39.263Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 51
+  },
+  "eval-opus-4a735751b1af64ba": {
+    "url": "https://memetuga.com",
+    "attempted": "2026-12-24T07:05:40.426Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 88,
+    "taken": "2026-12-24T07:05:40.426Z"
+  },
+  "c1-002": {
+    "url": "https://mossmere.netlify.app",
+    "attempted": "2026-12-24T07:37:34.299Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 111,
+    "taken": "2026-12-24T07:37:34.299Z"
+  },
+  "eval-opus-db04b7dd3304f30a": {
+    "url": "https://lateforclassgame.com/",
+    "attempted": "2026-12-24T07:37:18.920Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 106,
+    "taken": "2026-12-24T07:37:18.920Z"
+  },
+  "eval-opus-c6ac8c55cdc6726b": {
+    "url": "https://kerem-turhan.github.io/drive-to-2077/",
+    "attempted": "2026-12-24T07:05:54.466Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 94,
+    "taken": "2026-12-24T07:05:54.466Z"
+  },
+  "eval-opus-6979fd9883924efa": {
+    "url": "https://wakefire.vercel.app/?c=fumetto",
+    "attempted": "2026-12-24T07:05:56.435Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 89,
+    "taken": "2026-12-24T07:05:56.435Z"
+  },
+  "eval-opus-7b5fd84c24434abf": {
+    "url": "https://krnl.studio/games/last-drop/",
+    "attempted": "2026-12-24T07:06:04.454Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 60,
+    "taken": "2026-12-24T07:06:04.454Z"
+  },
+  "eval-opus-655e6261ff62620a": {
+    "url": "https://loktar00.github.io/llm-test-pages/iso-dungeon-opus56/",
+    "attempted": "2026-12-24T07:06:05.027Z",
+    "status": "ready",
+    "reason": "frame-0",
+    "score": 75,
+    "taken": "2026-12-24T07:06:05.027Z"
+  },
+  "eval-opus-973a9f23e2a44094": {
+    "url": "https://istanbul.creavit.studio",
+    "attempted": "2026-12-24T07:06:07.012Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 94
+  },
+  "eval-astra-284f3374a57c4852": {
+    "url": "https://patch.gg/play/bennykok/skyfall",
+    "attempted": "2026-12-24T07:37:52.598Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 104,
+    "taken": "2026-12-24T07:37:52.598Z"
+  },
+  "eval-astra-7c6fb683167f7ab5": {
+    "url": "https://omakasim.com",
+    "attempted": "2026-12-24T07:06:14.650Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 97,
+    "taken": "2026-12-24T07:06:14.650Z"
+  },
+  "eval-astra-dc8b793f512b5cce": {
+    "url": "https://jasonmichalas.github.io/stillbreak/",
+    "attempted": "2026-12-24T07:06:15.732Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 107,
+    "taken": "2026-12-24T07:06:15.732Z"
+  },
+  "c21-003": {
+    "url": "https://opengame.io/g/z7fcke5zr5",
+    "attempted": "2026-12-24T07:06:17.200Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 93,
+    "taken": "2026-12-24T07:06:17.200Z"
+  },
+  "c20-018": {
+    "url": "https://quimmedes.github.io/tidebloom/",
+    "attempted": "2026-12-24T07:38:43.038Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c21-001": {
+    "url": "https://yellowsunsystems.com/games/keep-the-moon/",
+    "attempted": "2026-12-24T07:06:24.685Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 115,
+    "taken": "2026-12-24T07:06:24.685Z"
+  },
+  "c20-019": {
+    "url": "https://gameslop.live/lab/retro-3d/claude-opus-5-6-maze-1/",
+    "attempted": "2026-12-24T07:06:24.719Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 108,
+    "taken": "2026-12-24T07:06:24.719Z"
+  },
+  "c20-020": {
+    "url": "https://chimera-game.marcindudek.dev/",
+    "attempted": "2026-12-24T07:06:25.399Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 90,
+    "taken": "2026-12-24T07:06:25.399Z"
+  },
+  "c20-017": {
+    "url": "https://tempura-code.github.io/perigee/",
+    "attempted": "2026-12-24T07:06:30.118Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 90,
+    "taken": "2026-12-24T07:06:30.118Z"
+  },
+  "c20-012": {
+    "url": "https://simutopia-midnight-taxi-726.moltencorn2048.chatgpt.site/",
+    "attempted": "2026-12-24T07:06:32.933Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 85,
+    "taken": "2026-12-24T07:06:32.933Z"
+  },
+  "c20-014": {
+    "url": "https://wuyin-shanmen.op7418.chatgpt.site/",
+    "attempted": "2026-12-24T07:06:34.598Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 91,
+    "taken": "2026-12-24T07:06:34.598Z"
+  },
+  "c20-013": {
+    "url": "https://aeonbreak.valid-mango-4309.chatgpt.site/",
+    "attempted": "2026-12-24T07:06:34.998Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 92,
+    "taken": "2026-12-24T07:06:34.998Z"
+  },
+  "c20-011": {
+    "url": "https://skybreak.merryfancy33.chatgpt.site/",
+    "attempted": "2026-12-24T07:37:36.738Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c20-009": {
+    "url": "https://meniscus-morning-drop-k7m4.admirabledove34.chatgpt.site/",
+    "attempted": "2026-12-24T07:37:38.457Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c20-008": {
+    "url": "https://jugar-ecos-de-orth.alonc-4103.chatgpt.site/",
+    "attempted": "2026-12-24T07:06:51.435Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 96,
+    "taken": "2026-12-24T07:06:51.435Z"
+  },
+  "c20-010": {
+    "url": "https://cherry-blossom-hollow.icyleopard1.chatgpt.site/",
+    "attempted": "2026-12-24T07:06:52.680Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 127,
+    "taken": "2026-12-24T07:06:52.680Z"
+  },
+  "c20-006": {
+    "url": "https://microduck.ribbedglove1024.chatgpt.site/",
+    "attempted": "2026-12-24T07:06:55.759Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 107,
+    "taken": "2026-12-24T07:06:55.759Z"
+  },
+  "c20-007": {
+    "url": "https://sillage-snowboard.beadedgranola32.chatgpt.site/",
+    "attempted": "2026-12-24T07:06:58.254Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 100,
+    "taken": "2026-12-24T07:06:58.254Z"
+  },
+  "c20-002": {
+    "url": "https://sternenschnee-wintermarkt.gr-shin5.chatgpt.site/",
+    "attempted": "2026-12-24T07:07:04.984Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 96,
+    "taken": "2026-12-24T07:07:04.984Z"
+  },
+  "c20-004": {
+    "url": "https://gundeck.quietmesa8192.chatgpt.site/",
+    "attempted": "2026-12-24T07:07:08.075Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 105,
+    "taken": "2026-12-24T07:07:08.075Z"
+  },
+  "c20-005": {
+    "url": "https://mosswood.bronzygleam128.chatgpt.site/",
+    "attempted": "2026-12-24T07:07:10.898Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 109,
+    "taken": "2026-12-24T07:07:10.898Z"
+  },
+  "c20-001": {
+    "url": "https://classic-mini-mk3.axialmarmot8.chatgpt.site/",
+    "attempted": "2026-12-24T07:37:40.431Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c19-020": {
+    "url": "https://vertice-racing-breno.eagerowlet24.chatgpt.site/",
+    "attempted": "2026-12-24T07:07:18.081Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 86,
+    "taken": "2026-12-24T07:07:18.081Z"
+  },
+  "c19-018": {
+    "url": "https://rloyd.github.io/starry-traveler/",
+    "attempted": "2026-12-24T07:07:20.365Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 99,
+    "taken": "2026-12-24T07:07:20.365Z"
+  },
+  "c19-017": {
+    "url": "https://sayan-pass.beadedounce7.chatgpt.site/",
+    "attempted": "2026-12-24T07:07:21.314Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 100,
+    "taken": "2026-12-24T07:07:21.314Z"
+  },
+  "c19-019": {
+    "url": "https://mochi-orb.pages.dev/",
+    "attempted": "2026-12-24T07:07:22.280Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 106,
+    "taken": "2026-12-24T07:07:22.280Z"
+  },
+  "c19-015": {
+    "url": "https://tempura-code.github.io/moonwake/",
+    "attempted": "2026-12-24T07:07:24.833Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 101,
+    "taken": "2026-12-24T07:07:24.833Z"
+  },
+  "c19-011": {
+    "url": "https://misaligned.eprice18.chatgpt.site/",
+    "attempted": "2026-12-24T07:07:28.518Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 92,
+    "taken": "2026-12-24T07:07:28.518Z"
+  },
+  "c19-012": {
+    "url": "https://birdheights.birnimal.net/",
+    "attempted": "2026-12-24T07:07:29.690Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 101,
+    "taken": "2026-12-24T07:07:29.690Z"
+  },
+  "c19-010": {
+    "url": "https://d3fo5z9fxobr63.cloudfront.net/",
+    "attempted": "2026-12-24T07:07:31.664Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 103,
+    "taken": "2026-12-24T07:07:31.664Z"
+  },
+  "c19-007": {
+    "url": "https://dead-tide-kasumi-run.vercel.app/",
+    "attempted": "2026-12-24T07:07:31.873Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 128,
+    "taken": "2026-12-24T07:07:31.873Z"
+  },
+  "c18-020": {
+    "url": "https://runway-26-hornet.jlo357628.chatgpt.site/",
+    "attempted": "2026-12-24T07:37:41.144Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c18-019": {
+    "url": "https://highwater-jade.vercel.app/",
+    "attempted": "2026-12-24T07:07:39.483Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 98,
+    "taken": "2026-12-24T07:07:39.483Z"
+  },
+  "c19-002": {
+    "url": "https://danluu.com/game/ss/",
+    "attempted": "2026-12-24T07:07:39.814Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 83,
+    "taken": "2026-12-24T07:07:39.814Z"
+  },
+  "c19-004": {
+    "url": "https://rascal-rush.hestrny.chatgpt.site/",
+    "attempted": "2026-12-24T07:07:40.065Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 129,
+    "taken": "2026-12-24T07:07:40.065Z"
+  },
+  "c18-013": {
+    "url": "https://theme-park-empire.foamyhull8.chatgpt.site/",
+    "attempted": "2026-12-24T07:07:47.732Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 112,
+    "taken": "2026-12-24T07:07:47.732Z"
+  },
+  "c18-014": {
+    "url": "https://sustain.q32.chatgpt.site/",
+    "attempted": "2026-12-24T07:07:48.124Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 108,
+    "taken": "2026-12-24T07:07:48.124Z"
+  },
+  "c18-015": {
+    "url": "https://echo-wing-last-train.nimblehoneydew512.chatgpt.site/",
+    "attempted": "2026-12-24T07:07:49.242Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 107,
+    "taken": "2026-12-24T07:07:49.242Z"
+  },
+  "c18-016": {
+    "url": "https://midnight-sleigh-sk25.glitteringrobin16.chatgpt.site/",
+    "attempted": "2026-12-24T07:07:49.373Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 126,
+    "taken": "2026-12-24T07:07:49.373Z"
+  },
+  "c18-012": {
+    "url": "https://puruppu-park-k27.mutedmacaron10.chatgpt.site/",
+    "attempted": "2026-12-24T07:07:59.831Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 103,
+    "taken": "2026-12-24T07:07:59.831Z"
+  },
+  "c18-007": {
+    "url": "https://dear-shopkeeper.purplemile8.chatgpt.site/",
+    "attempted": "2026-12-24T07:08:05.473Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 112,
+    "taken": "2026-12-24T07:08:05.473Z"
+  },
+  "c18-011": {
+    "url": "https://aether-vivus.white-alder-8468.chatgpt.site/",
+    "attempted": "2026-12-24T07:08:10.497Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 131,
+    "taken": "2026-12-24T07:08:10.497Z"
+  },
+  "c18-006": {
+    "url": "https://tidewing-riviera.fullchub28.chatgpt.site/",
+    "attempted": "2026-12-24T07:08:10.852Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 112,
+    "taken": "2026-12-24T07:08:10.852Z"
+  },
+  "c18-005": {
+    "url": "https://do-you-hear-crossword.epoch-3293.chatgpt.site/",
+    "attempted": "2026-12-24T07:08:12.566Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 54,
+    "taken": "2026-12-24T07:08:12.566Z"
+  },
+  "c18-010": {
+    "url": "https://longjiang-footspa.abloom-gecko-8329.chatgpt.site/",
+    "attempted": "2026-12-24T07:08:13.679Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 73,
+    "taken": "2026-12-24T07:08:13.679Z"
+  },
+  "c18-004": {
+    "url": "https://prypiat-polissia.branchingsorbet16.chatgpt.site/",
+    "attempted": "2026-12-24T07:37:41.828Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c17-020": {
+    "url": "https://dist-gamma-ten-52.vercel.app/",
+    "attempted": "2026-12-24T07:38:14.313Z",
+    "status": "ready",
+    "reason": "frame-4",
+    "score": 99,
+    "taken": "2026-12-24T07:38:14.313Z"
+  },
+  "c18-001": {
+    "url": "https://caldera-residence.heapedcrest6.chatgpt.site/",
+    "attempted": "2026-12-24T07:37:42.459Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c18-002": {
+    "url": "https://where-the-woods-walk.remarkablerat8.chatgpt.site/",
+    "attempted": "2026-12-24T07:08:35.331Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 105,
+    "taken": "2026-12-24T07:08:35.331Z"
+  },
+  "c17-019": {
+    "url": "https://enzovezzaro.github.io/Quisqueya/",
+    "attempted": "2026-12-24T07:38:16.746Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 97,
+    "taken": "2026-12-24T07:38:16.746Z"
+  },
+  "c17-015": {
+    "url": "https://pitch.designhunt.chatgpt.site/",
+    "attempted": "2026-12-24T07:38:15.413Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c17-012": {
+    "url": "https://justplayweb.com/game/graffiti-city/",
+    "attempted": "2026-12-24T07:08:44.868Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 89,
+    "taken": "2026-12-24T07:08:44.868Z"
+  },
+  "c17-017": {
+    "url": "https://snowbound-frost-ridge.andrewandsong401235.chatgpt.site/",
+    "attempted": "2026-12-24T07:38:14.880Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c17-016": {
+    "url": "https://coinstronauts-moon-run.luckycabin11.chatgpt.site/",
+    "attempted": "2026-12-24T07:08:45.767Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 96,
+    "taken": "2026-12-24T07:08:45.767Z"
+  },
+  "c17-010": {
+    "url": "https://chicksmithstudio.com/chickie-latte",
+    "attempted": "2026-12-24T07:08:52.194Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 112,
+    "taken": "2026-12-24T07:08:52.194Z"
+  },
+  "c17-009": {
+    "url": "https://old-london-bridge-1600.denis-shiryaev.chatgpt.site/",
+    "attempted": "2026-12-24T07:08:52.676Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 111,
+    "taken": "2026-12-24T07:08:52.676Z"
+  },
+  "c17-007": {
+    "url": "https://yamanotoki.jp/?lang=ja&src=x",
+    "attempted": "2026-12-24T07:08:53.712Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 95,
+    "taken": "2026-12-24T07:08:53.712Z"
+  },
+  "c17-008": {
+    "url": "https://lake.ryo.lu/",
+    "attempted": "2026-12-24T07:09:01.259Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 93,
+    "taken": "2026-12-24T07:09:01.259Z"
+  },
+  "c17-003": {
+    "url": "https://catstack-justinlll.bonnylemur256.chatgpt.site/",
+    "attempted": "2026-12-24T07:09:01.531Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 125,
+    "taken": "2026-12-24T07:09:01.531Z"
+  },
+  "c17-005": {
+    "url": "https://long-way-home-hooghly.trueoatmeal256.chatgpt.site/",
+    "attempted": "2026-12-24T07:38:16.027Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c17-004": {
+    "url": "https://undead.vishalmenda.com/",
+    "attempted": "2026-12-24T07:09:07.470Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 117,
+    "taken": "2026-12-24T07:09:07.470Z"
+  },
+  "c16-020": {
+    "url": "https://bench-gg.netlify.app/",
+    "attempted": "2026-12-24T07:38:33.825Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 93,
+    "taken": "2026-12-24T07:38:33.825Z"
+  },
+  "c17-001": {
+    "url": "https://xenithone.github.io/unfiled/games/ward-call/",
+    "attempted": "2026-12-24T07:39:25.071Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c16-019": {
+    "url": "https://compute-frontier.eggsyzac85545.chatgpt.site/",
+    "attempted": "2026-12-24T07:09:19.296Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 103,
+    "taken": "2026-12-24T07:09:19.296Z"
+  },
+  "c16-018": {
+    "url": "https://shuibo.mianbaoai.com/",
+    "attempted": "2026-12-24T07:09:22.078Z",
+    "status": "failed",
+    "reason": "blocked"
+  },
+  "c16-017": {
+    "url": "https://zappigames.com/imposter-game",
+    "attempted": "2026-12-24T07:09:22.277Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 95
+  },
+  "c16-016": {
+    "url": "https://zappigames.com/sky-dunk",
+    "attempted": "2026-12-24T07:09:25.567Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 95
+  },
+  "c16-015": {
+    "url": "https://undogames.cz/#game=germs",
+    "attempted": "2026-12-24T07:09:35.054Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 80
+  },
+  "c16-014": {
+    "url": "https://www.mazenzwin.com/play",
+    "attempted": "2026-12-24T07:09:35.167Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 87
+  },
+  "c17-002": {
+    "url": "https://baixi-city-17.lwt-980916.chatgpt.site/",
+    "attempted": "2026-12-24T07:09:36.109Z",
+    "status": "review",
+    "reason": "editor-check"
+  },
+  "c16-013": {
+    "url": "https://bicycle-kicks-e179jl.uat.rive.to/",
+    "attempted": "2026-12-24T07:39:04.486Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 108,
+    "taken": "2026-12-24T07:39:04.486Z"
+  },
+  "c16-003": {
+    "url": "https://the-last-warmth.vercel.app/",
+    "attempted": "2026-12-24T07:09:41.612Z",
+    "status": "failed",
+    "reason": "HTTP 429"
+  },
+  "c16-006": {
+    "url": "https://patch.gg/games/blendi/nocturne",
+    "attempted": "2026-12-24T07:09:42.160Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 65
+  },
+  "c16-005": {
+    "url": "https://dead-rush.itnavi.chatgpt.site/",
+    "attempted": "2026-12-24T07:09:42.659Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 113,
+    "taken": "2026-12-24T07:09:42.659Z"
+  },
+  "c16-004": {
+    "url": "https://meshy.land/g/mrc-meshy-rally-championship-xpa4bapetyl7",
+    "attempted": "2026-12-24T07:09:45.925Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 78
+  },
+  "c16-002": {
+    "url": "https://youdianse.brisktortoise8.chatgpt.site/",
+    "attempted": "2026-12-24T07:38:44.112Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c15-019": {
+    "url": "https://flyby.rafalofficialyt.chatgpt.site/",
+    "attempted": "2026-12-24T07:38:45.279Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c15-020": {
+    "url": "https://kotoba-no-mori-f7x.itnavi.chatgpt.site/",
+    "attempted": "2026-12-24T07:09:53.199Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 111,
+    "taken": "2026-12-24T07:09:53.199Z"
+  },
+  "c15-017": {
+    "url": "https://voyage-gamma-seven.vercel.app",
+    "attempted": "2026-12-24T07:39:55.656Z",
+    "status": "ready",
+    "reason": "frame-5",
+    "score": 105,
+    "taken": "2026-12-24T07:39:55.656Z"
+  },
+  "c15-016": {
+    "url": "https://scrapjaw.vercel.app/",
+    "attempted": "2026-12-24T07:09:59.477Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 112,
+    "taken": "2026-12-24T07:09:59.477Z"
+  },
+  "eval-astra-def76024d37e236b": {
+    "url": "https://vesper-sunfall.lazypers.chatgpt.site/",
+    "attempted": "2026-12-24T07:39:05.214Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c15-012": {
+    "url": "https://www.playdrop.ai/@olivier/last-signal",
+    "attempted": "2026-12-24T07:10:07.863Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 84,
+    "taken": "2026-12-24T07:10:07.863Z"
+  },
+  "c15-015": {
+    "url": "https://purrsuit.danieldafoe.com",
+    "attempted": "2026-12-24T07:10:08.793Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 112,
+    "taken": "2026-12-24T07:10:08.793Z"
+  },
+  "eval-astra-0149b4cdb3be8ba0": {
+    "url": "https://kestrel-open-skies.kestrelstudios.workers.dev/",
+    "attempted": "2026-12-24T07:10:10.548Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 105,
+    "taken": "2026-12-24T07:10:10.548Z"
+  },
+  "c15-011": {
+    "url": "https://infinite-blade-realm.artistichutch8.chatgpt.site/",
+    "attempted": "2026-12-24T07:39:26.138Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c15-007": {
+    "url": "https://playschoolrun.com/",
+    "attempted": "2026-12-24T07:40:03.109Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 102
+  },
+  "eval-astra-00c8a6e861917a1e": {
+    "url": "https://zwheacnbv.8x.gg/",
+    "attempted": "2026-12-24T07:39:46.190Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 110,
+    "taken": "2026-12-24T07:39:46.190Z"
+  },
+  "c15-005": {
+    "url": "https://arcade.ronkiehn.dev/retro-war",
+    "attempted": "2026-12-24T07:10:34.390Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 68,
+    "taken": "2026-12-24T07:10:34.390Z"
+  },
+  "c15-003": {
+    "url": "https://lake-evolution-kit26.sparklingnashi64.chatgpt.site/",
+    "attempted": "2026-12-24T07:10:41.261Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 96,
+    "taken": "2026-12-24T07:10:41.261Z"
+  },
+  "c15-002": {
+    "url": "https://afterburn-gold.vercel.app/",
+    "attempted": "2026-12-24T07:10:57.115Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 92,
+    "taken": "2026-12-24T07:10:57.115Z"
+  },
+  "c15-004": {
+    "url": "https://eliz-ice-kingdom-northstar.sparklingnashi64.chatgpt.site/",
+    "attempted": "2026-12-24T07:11:03.907Z",
+    "status": "ready",
+    "reason": "frame-5",
+    "score": 108,
+    "taken": "2026-12-24T07:11:03.907Z"
+  },
+  "c15-006": {
+    "url": "https://driver-larry.turbolarry.chatgpt.site/",
+    "attempted": "2026-12-24T07:39:48.873Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c15-009": {
+    "url": "https://teachermadeapps.pages.dev/games/christmas-adventure/",
+    "attempted": "2026-12-24T07:11:13.189Z",
+    "status": "ready",
+    "reason": "frame-6",
+    "score": 107,
+    "taken": "2026-12-24T07:11:13.189Z"
+  },
+  "c15-001": {
+    "url": "https://play.exotherm.app",
+    "attempted": "2026-12-24T07:11:20.532Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 103
+  },
+  "c14-020": {
+    "url": "https://kenzu-neon-colossus.lambdaclass-2364.chatgpt.site/",
+    "attempted": "2026-12-24T07:11:24.917Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 99,
+    "taken": "2026-12-24T07:11:24.917Z"
+  },
+  "c14-018": {
+    "url": "https://big-whale-hunter-deepline.vercel.app/",
+    "attempted": "2026-12-24T07:11:33.868Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 117
+  },
+  "c14-015": {
+    "url": "https://powderhound.radiantbay2.chatgpt.site",
+    "attempted": "2026-12-24T07:11:45.251Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 108,
+    "taken": "2026-12-24T07:11:45.251Z"
+  },
+  "c14-019": {
+    "url": "https://thefuturrjfhejh.github.io/aurora-atelier/Aurora.html?v=51",
+    "attempted": "2026-12-24T07:11:47.755Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 104,
+    "taken": "2026-12-24T07:11:47.755Z"
+  },
+  "c14-014": {
+    "url": "https://eat-everything-two.vercel.app/",
+    "attempted": "2026-12-24T07:11:49.144Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 126,
+    "taken": "2026-12-24T07:11:49.144Z"
+  },
+  "c14-012": {
+    "url": "https://games.aretebase.com/puffhop/",
+    "attempted": "2026-12-24T07:12:06.371Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 113,
+    "taken": "2026-12-24T07:12:06.371Z"
+  },
+  "c14-013": {
+    "url": "https://tideengine.vearah.com",
+    "attempted": "2026-12-24T07:12:08.469Z",
+    "status": "ready",
+    "reason": "frame-5",
+    "score": 110,
+    "taken": "2026-12-24T07:12:08.469Z"
+  },
+  "c14-017": {
+    "url": "https://shenzhen-shanhai.juicyfox8.chatgpt.site",
+    "attempted": "2026-12-24T07:12:10.094Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 102,
+    "taken": "2026-12-24T07:12:10.094Z"
+  },
+  "c14-011": {
+    "url": "https://contested-order-europe.vercel.app/",
+    "attempted": "2026-12-24T07:12:27.362Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 97,
+    "taken": "2026-12-24T07:12:27.362Z"
+  },
+  "c14-004": {
+    "url": "https://m4ndingo.github.io/games/mil-hojas/",
+    "attempted": "2026-12-24T07:12:47.277Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 100,
+    "taken": "2026-12-24T07:12:47.277Z"
+  },
+  "c14-007": {
+    "url": "https://demo.csadvan.com/ai_game3/v3.html",
+    "attempted": "2026-12-24T07:12:49.076Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 104,
+    "taken": "2026-12-24T07:12:49.076Z"
+  },
+  "c14-005": {
+    "url": "https://safa-temp.vercel.app/",
+    "attempted": "2026-12-24T07:12:49.570Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 103,
+    "taken": "2026-12-24T07:12:49.570Z"
+  },
+  "c14-009": {
+    "url": "https://ashen-bell-iii.tokengremlin.chatgpt.site/",
+    "attempted": "2026-12-24T07:39:50.667Z",
+    "status": "ready",
+    "reason": "checked-frame-3",
+    "taken": "2026-12-24T07:12:53.005Z"
+  },
+  "c14-008": {
+    "url": "https://www.astrocade.com/games/chromaburn/01M9Y1Z9NQK2FEGM5JZ9BDK5Y3",
+    "attempted": "2026-12-24T07:13:03.169Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 1
+  },
+  "c13-020": {
+    "url": "https://monsoon.quickcric.online/",
+    "attempted": "2026-12-24T07:13:06.413Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 98,
+    "taken": "2026-12-24T07:13:06.413Z"
+  },
+  "c13-017": {
+    "url": "https://linuskon.github.io/earthworks-rts/",
+    "attempted": "2026-12-24T07:13:08.075Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 109,
+    "taken": "2026-12-24T07:13:08.075Z"
+  },
+  "c13-018": {
+    "url": "https://aftertide.chuanhongli800.chatgpt.site",
+    "attempted": "2026-12-24T07:13:08.760Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 104,
+    "taken": "2026-12-24T07:13:08.760Z"
+  },
+  "c13-012": {
+    "url": "https://inhabitats.solo.engineer/",
+    "attempted": "2026-12-24T07:39:54.695Z",
+    "status": "failed",
+    "reason": "unreachable"
+  },
+  "c13-016": {
+    "url": "https://sunbreak.reinvent-labs.com/",
+    "attempted": "2026-12-24T07:13:11.180Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 93,
+    "taken": "2026-12-24T07:13:11.180Z"
+  },
+  "c13-015": {
+    "url": "https://rick-and-morty-game-ten.vercel.app/",
+    "attempted": "2026-12-24T07:13:16.654Z",
+    "status": "failed",
+    "reason": "unreachable"
+  },
+  "c13-010": {
+    "url": "https://monaco-riviera-time-trial.brainy-rice-4552.chatgpt.site/",
+    "attempted": "2026-12-24T07:13:24.643Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 111,
+    "taken": "2026-12-24T07:13:24.643Z"
+  },
+  "c13-008": {
+    "url": "https://x3js.com/creations/cold-signal",
+    "attempted": "2026-12-24T07:13:25.788Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c14-002": {
+    "url": "https://fortsembly.com/",
+    "attempted": "2026-12-24T07:13:35.988Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 12
+  },
+  "c13-013": {
+    "url": "https://zingy-medley-nwg6.here.now/",
+    "attempted": "2026-12-24T07:13:45.677Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 101,
+    "taken": "2026-12-24T07:13:45.677Z"
+  },
+  "c13-011": {
+    "url": "https://atlas-by-talkaboutdesign.designhunt.chatgpt.site/",
+    "attempted": "2026-12-24T07:13:52.149Z",
+    "status": "ready",
+    "reason": "frame-4",
+    "score": 93,
+    "taken": "2026-12-24T07:13:52.149Z"
+  },
+  "c13-004": {
+    "url": "https://gift-drop-3nf.pages.dev",
+    "attempted": "2026-12-24T07:13:59.320Z",
+    "status": "ready",
+    "reason": "frame-0",
+    "score": 87,
+    "taken": "2026-12-24T07:13:59.320Z"
+  },
+  "c13-009": {
+    "url": "https://liveblocks.io/examples/transport-game/nextjs-transport-game/preview?dub_id=0LbQPgV32izFpeC0",
+    "attempted": "2026-12-24T07:14:02.063Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c13-002": {
+    "url": "https://dock-or-crash.pages.dev/ep99/",
+    "attempted": "2026-12-24T07:14:09.678Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 110,
+    "taken": "2026-12-24T07:14:09.678Z"
+  },
+  "c13-001": {
+    "url": "https://dock-or-crash.pages.dev/ep98/",
+    "attempted": "2026-12-24T07:14:10.468Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 108,
+    "taken": "2026-12-24T07:14:10.468Z"
+  },
+  "c13-007": {
+    "url": "https://zombiefirelane.com",
+    "attempted": "2026-12-24T07:14:11.339Z",
+    "status": "ready",
+    "reason": "checked",
+    "taken": "2026-12-24T07:14:11.339Z"
+  },
+  "c13-005": {
+    "url": "https://satyaxbt.github.io/play-windwing/",
+    "attempted": "2026-12-24T07:14:23.138Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 133,
+    "taken": "2026-12-24T07:14:23.138Z"
+  },
+  "c12-020": {
+    "url": "https://dock-or-crash.pages.dev/ep97/",
+    "attempted": "2026-12-24T07:14:23.518Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 105,
+    "taken": "2026-12-24T07:14:23.518Z"
+  },
+  "c12-018": {
+    "url": "https://dock-or-crash.pages.dev/ep94/",
+    "attempted": "2026-12-24T07:14:24.004Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 110,
+    "taken": "2026-12-24T07:14:24.004Z"
+  },
+  "c12-019": {
+    "url": "https://dock-or-crash.pages.dev/ep95/",
+    "attempted": "2026-12-24T07:14:27.009Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 107,
+    "taken": "2026-12-24T07:14:27.009Z"
+  },
+  "c13-003": {
+    "url": "https://nightline-coast-drive.basicdough1.chatgpt.site/",
+    "attempted": "2026-12-24T07:39:56.685Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c12-015": {
+    "url": "https://dock-or-crash.pages.dev/ep91/",
+    "attempted": "2026-12-24T07:15:13.279Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 105,
+    "taken": "2026-12-24T07:15:13.279Z"
+  },
+  "c12-016": {
+    "url": "https://dock-or-crash.pages.dev/ep92/",
+    "attempted": "2026-12-24T07:15:13.511Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 108,
+    "taken": "2026-12-24T07:15:13.511Z"
+  },
+  "c12-017": {
+    "url": "https://dock-or-crash.pages.dev/ep93/",
+    "attempted": "2026-12-24T07:15:13.543Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 105,
+    "taken": "2026-12-24T07:15:13.543Z"
+  },
+  "c12-014": {
+    "url": "https://dock-or-crash.pages.dev/ep89/",
+    "attempted": "2026-12-24T07:15:13.894Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 107,
+    "taken": "2026-12-24T07:15:13.894Z"
+  },
+  "c12-009": {
+    "url": "https://dock-or-crash.pages.dev/ep96/",
+    "attempted": "2026-12-24T07:15:22.587Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 108,
+    "taken": "2026-12-24T07:15:22.587Z"
+  },
+  "c12-013": {
+    "url": "https://dock-or-crash.pages.dev/ep88/",
+    "attempted": "2026-12-24T07:15:22.670Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 110,
+    "taken": "2026-12-24T07:15:22.670Z"
+  },
+  "c12-012": {
+    "url": "https://yashasvi0427.github.io/afterglow-mumbai/",
+    "attempted": "2026-12-24T07:15:23.347Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 96,
+    "taken": "2026-12-24T07:15:23.347Z"
+  },
+  "c12-007": {
+    "url": "https://super.firesilicon.com/arena",
+    "attempted": "2026-12-24T07:15:29.161Z",
+    "status": "failed",
+    "reason": "blocked"
+  },
+  "c12-006": {
+    "url": "https://coastrushplay.com/",
+    "attempted": "2026-12-24T07:15:37.096Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 88,
+    "taken": "2026-12-24T07:15:37.096Z"
+  },
+  "c11-019": {
+    "url": "https://tennis.adorable.run",
+    "attempted": "2026-12-24T07:15:58.340Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 99,
+    "taken": "2026-12-24T07:15:58.340Z"
+  },
+  "c12-011": {
+    "url": "https://playdarkagents.com/",
+    "attempted": "2026-12-24T07:16:01.321Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": -15,
+    "taken": "2026-12-24T07:16:01.321Z"
+  },
+  "c12-010": {
+    "url": "https://opengame.io/g/zunpkg3h46?c=12f77e",
+    "attempted": "2026-12-24T07:16:04.115Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 126
+  },
+  "c11-017": {
+    "url": "https://playgama.com/game/74dgvcu5gjdutn?from=playgama-ai",
+    "attempted": "2026-12-24T07:16:08.692Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 71
+  },
+  "c11-016": {
+    "url": "https://rooftop-rush-alpha.vercel.app/",
+    "attempted": "2026-12-24T07:16:09.796Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 105,
+    "taken": "2026-12-24T07:16:09.796Z"
+  },
+  "c11-015": {
+    "url": "https://apartment20.determinedaria8.chatgpt.site/",
+    "attempted": "2026-12-24T07:16:19.051Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 111,
+    "taken": "2026-12-24T07:16:19.051Z"
+  },
+  "c11-020": {
+    "url": "https://www.samaote.com/game/finn/",
+    "attempted": "2026-12-24T07:16:19.116Z",
+    "status": "ready",
+    "reason": "frame-4",
+    "score": 113,
+    "taken": "2026-12-24T07:16:19.116Z"
+  },
+  "c11-014": {
+    "url": "https://lumen-basin-3d-n7q.workspace-553057.chatgpt.site/",
+    "attempted": "2026-12-24T07:16:24.877Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 97,
+    "taken": "2026-12-24T07:16:24.877Z"
+  },
+  "c11-013": {
+    "url": "https://tt-roadster-8n-3d.fine-elk-8486.chatgpt.site/",
+    "attempted": "2026-12-24T07:16:28.555Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 80,
+    "taken": "2026-12-24T07:16:28.555Z"
+  },
+  "c11-012": {
+    "url": "https://house-of-the-ninth-bell.yashasvi-0427.chatgpt.site/",
+    "attempted": "2026-12-24T07:16:32.379Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 84,
+    "taken": "2026-12-24T07:16:32.379Z"
+  },
+  "c11-011": {
+    "url": "https://u-zastavky-3d.artistictang8.chatgpt.site/",
+    "attempted": "2026-12-24T07:16:48.543Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 104,
+    "taken": "2026-12-24T07:16:48.543Z"
+  },
+  "c11-010": {
+    "url": "https://spaceworld.homerow.club/",
+    "attempted": "2026-12-24T07:16:57.027Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 130,
+    "taken": "2026-12-24T07:16:57.027Z"
+  },
+  "eval-astra-51bf1c29c3fd87ff": {
+    "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne",
+    "attempted": "2026-12-24T07:39:56.779Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c11-009": {
+    "url": "https://tribunatripera.com/estadio",
+    "attempted": "2026-12-24T07:17:02.768Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 95,
+    "taken": "2026-12-24T07:17:02.768Z"
+  },
+  "c11-007": {
+    "url": "https://pinevale-alpine-railway.richard-mart-0470.chatgpt.site/",
+    "attempted": "2026-12-24T07:17:05.642Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 102,
+    "taken": "2026-12-24T07:17:05.642Z"
+  },
+  "c10-020": {
+    "url": "https://yuanghai-ocean-voyage.curvedfolio19.chatgpt.site/",
+    "attempted": "2026-12-24T07:17:20.173Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 105,
+    "taken": "2026-12-24T07:17:20.173Z"
+  },
+  "c11-008": {
+    "url": "https://umeda.zizly.co/",
+    "attempted": "2026-12-24T07:17:25.356Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 106,
+    "taken": "2026-12-24T07:17:25.356Z"
+  },
+  "c10-019": {
+    "url": "https://pocketmumbai.online/",
+    "attempted": "2026-12-24T07:17:25.683Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 97,
+    "taken": "2026-12-24T07:17:25.683Z"
+  },
+  "c11-006": {
+    "url": "https://fanhhh1103.github.io/ai-girls-3d-to-pixel-tennis/",
+    "attempted": "2026-12-24T07:17:36.624Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 108,
+    "taken": "2026-12-24T07:17:36.624Z"
+  },
+  "c11-005": {
+    "url": "https://fanhhh1103.github.io/rainy-chinese-alley-3d/",
+    "attempted": "2026-12-24T07:17:46.082Z",
+    "status": "ready",
+    "reason": "frame-5",
+    "score": 104,
+    "taken": "2026-12-24T07:17:46.082Z"
+  },
+  "c10-015": {
+    "url": "https://playrewind.pages.dev/",
+    "attempted": "2026-12-24T07:17:55.511Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 102,
+    "taken": "2026-12-24T07:17:55.511Z"
+  },
+  "c10-014": {
+    "url": "https://dock-or-crash.pages.dev/ep60/",
+    "attempted": "2026-12-24T07:17:57.321Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 107,
+    "taken": "2026-12-24T07:17:57.321Z"
+  },
+  "c10-013": {
+    "url": "https://dock-or-crash.pages.dev/ep72/",
+    "attempted": "2026-12-24T07:18:03.989Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 109,
+    "taken": "2026-12-24T07:18:03.989Z"
+  },
+  "c10-016": {
+    "url": "https://ezefdeil.github.io/el-camino-de-brochero/",
+    "attempted": "2026-12-24T07:18:05.303Z",
+    "status": "ready",
+    "reason": "frame-5",
+    "score": 102,
+    "taken": "2026-12-24T07:18:05.303Z"
+  },
+  "c10-010": {
+    "url": "https://dock-or-crash.pages.dev/ep83/",
+    "attempted": "2026-12-24T07:18:06.914Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 104,
+    "taken": "2026-12-24T07:18:06.914Z"
+  },
+  "c10-018": {
+    "url": "https://mandato.g4oscloud.com/?jornada=b",
+    "attempted": "2026-12-24T07:18:11.036Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c10-009": {
+    "url": "https://dock-or-crash.pages.dev/ep85/",
+    "attempted": "2026-12-24T07:18:13.208Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 109,
+    "taken": "2026-12-24T07:18:13.208Z"
+  },
+  "c10-005": {
+    "url": "https://slipstream-kestrel-run.jetcoot.chatgpt.site/",
+    "attempted": "2026-12-24T07:18:18.143Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 97,
+    "taken": "2026-12-24T07:18:18.143Z"
+  },
+  "c10-017": {
+    "url": "https://tiger-mountain-flight.zachweezy.chatgpt.site/",
+    "attempted": "2026-12-24T07:18:22.269Z",
+    "status": "ready",
+    "reason": "frame-6",
+    "score": 103,
+    "taken": "2026-12-24T07:18:22.269Z"
+  },
+  "c10-004": {
+    "url": "https://sf-f1.vercel.app/",
+    "attempted": "2026-12-24T07:18:30.538Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 101,
+    "taken": "2026-12-24T07:18:30.538Z"
+  },
+  "c10-001": {
+    "url": "https://nikhilramesh.org/loop-park/",
+    "attempted": "2026-12-24T07:18:31.139Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 94
+  },
+  "c10-006": {
+    "url": "https://tidebound-sunshard-isles.tweedychaff128.chatgpt.site/",
+    "attempted": "2026-12-24T07:18:31.212Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 112,
+    "taken": "2026-12-24T07:18:31.212Z"
+  },
+  "c9-020": {
+    "url": "https://davidhurtadoai.github.io/tu-barrio-street-racing/",
+    "attempted": "2026-12-24T07:18:37.627Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 105,
+    "taken": "2026-12-24T07:18:37.627Z"
+  },
+  "c9-019": {
+    "url": "https://playduskward.com/",
+    "attempted": "2026-12-24T07:18:39.256Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 85
+  },
+  "c10-002": {
+    "url": "https://nitzan.games/desktop-games/quarter-mile/index.html",
+    "attempted": "2026-12-24T07:18:48.705Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 92,
+    "taken": "2026-12-24T07:18:48.705Z"
+  },
+  "c9-012": {
+    "url": "https://immike.github.io/SKYRIFT/",
+    "attempted": "2026-12-24T07:19:08.245Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 110
+  },
+  "c9-018": {
+    "url": "https://lab.37degr.ee/torq",
+    "attempted": "2026-12-24T07:19:20.702Z",
+    "status": "ready",
+    "reason": "checked",
+    "taken": "2026-12-24T07:19:20.702Z"
+  },
+  "c9-017": {
+    "url": "https://silk-and-chrome.auburnclay16.chatgpt.site/",
+    "attempted": "2026-12-24T07:19:34.467Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 105,
+    "taken": "2026-12-24T07:19:34.467Z"
+  },
+  "c9-015": {
+    "url": "https://inkbloom.contenthornbill32.chatgpt.site/",
+    "attempted": "2026-12-24T07:19:42.135Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c9-016": {
+    "url": "https://paper-atlas-a-letter-home.andrewwaterworth366.chatgpt.site/",
+    "attempted": "2026-12-24T07:19:50.803Z",
+    "status": "ready",
+    "reason": "checked",
+    "taken": "2026-12-24T07:19:50.803Z"
+  },
+  "c9-008": {
+    "url": "https://tahooki.com/games/jamsimanyo/",
+    "attempted": "2026-12-24T07:19:52.236Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 110,
+    "taken": "2026-12-24T07:19:52.236Z"
+  },
+  "c9-010": {
+    "url": "https://sundive-pulse.silkensardine6.chatgpt.site/play",
+    "attempted": "2026-12-24T07:19:52.575Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 94,
+    "taken": "2026-12-24T07:19:52.575Z"
+  },
+  "c9-007": {
+    "url": "https://dvaraka-3d.vercel.app/",
+    "attempted": "2026-12-24T07:20:07.755Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 108,
+    "taken": "2026-12-24T07:20:07.755Z"
+  },
+  "c9-009": {
+    "url": "https://chronicleofconquest.com/",
+    "attempted": "2026-12-24T07:20:17.356Z",
+    "status": "ready",
+    "reason": "frame-6",
+    "score": 98,
+    "taken": "2026-12-24T07:20:17.356Z"
+  },
+  "c9-004": {
+    "url": "https://canakkale-1915-son-telgraf.alibeyyoutube.chatgpt.site/",
+    "attempted": "2026-12-24T07:20:39.136Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 95,
+    "taken": "2026-12-24T07:20:39.136Z"
+  },
+  "c9-006": {
+    "url": "https://ridgeline.lol/",
+    "attempted": "2026-12-24T07:20:41.154Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 108,
+    "taken": "2026-12-24T07:20:41.154Z"
+  },
+  "c9-005": {
+    "url": "https://overslop.nathanschroeder.dev/",
+    "attempted": "2026-12-24T07:20:41.890Z",
+    "status": "ready",
+    "reason": "frame-5",
+    "score": 133,
+    "taken": "2026-12-24T07:20:41.890Z"
+  },
+  "c8-020": {
+    "url": "https://ryft.fun/games/mug9nw-midtown-mayhem",
+    "attempted": "2026-12-24T07:20:44.233Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c9-003": {
+    "url": "https://feiyan.chuanhongli800.chatgpt.site/",
+    "attempted": "2026-12-24T07:39:57.708Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c8-018": {
+    "url": "https://low-sun-five.vercel.app/",
+    "attempted": "2026-12-24T07:21:02.944Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 109,
+    "taken": "2026-12-24T07:21:02.944Z"
+  },
+  "c9-001": {
+    "url": "https://sea-worthy-marina.moistjewel16.chatgpt.site/",
+    "attempted": "2026-12-24T07:21:03.188Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 104,
+    "taken": "2026-12-24T07:21:03.188Z"
+  },
+  "c9-002": {
+    "url": "https://deadsignalzombies.com/",
+    "attempted": "2026-12-24T07:21:06.684Z",
+    "status": "ready",
+    "reason": "checked",
+    "taken": "2026-12-24T07:21:06.684Z"
+  },
+  "c8-014": {
+    "url": "https://apex-court.brandontroberts.chatgpt.site/",
+    "attempted": "2026-12-24T07:21:20.904Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 91,
+    "taken": "2026-12-24T07:21:20.904Z"
+  },
+  "c8-016": {
+    "url": "https://riff-riot-iota.vercel.app/",
+    "attempted": "2026-12-24T07:21:27.233Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 110,
+    "taken": "2026-12-24T07:21:27.233Z"
+  },
+  "c8-015": {
+    "url": "https://kevintngo.github.io/starglade-astra/",
+    "attempted": "2026-12-24T07:21:30.473Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 112,
+    "taken": "2026-12-24T07:21:30.473Z"
+  },
+  "c8-011": {
+    "url": "https://pelagos.zcw44.com/",
+    "attempted": "2026-12-24T07:21:31.555Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 92,
+    "taken": "2026-12-24T07:21:31.555Z"
+  },
+  "c8-013": {
+    "url": "https://three-point-club-shotmaker.vercel.app/",
+    "attempted": "2026-12-24T07:21:31.721Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 104,
+    "taken": "2026-12-24T07:21:31.721Z"
+  },
+  "c8-017": {
+    "url": "https://the-toy-court.pageofzk.chatgpt.site/",
+    "attempted": "2026-12-24T07:21:42.349Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 109
+  },
+  "c8-005": {
+    "url": "https://pelicanrun.pages.dev/",
+    "attempted": "2026-12-24T07:21:43.241Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 106,
+    "taken": "2026-12-24T07:21:43.241Z"
+  },
+  "c8-010": {
+    "url": "https://jiangwan-last-train.vercel.app/",
+    "attempted": "2026-12-24T07:22:16.740Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 98,
+    "taken": "2026-12-24T07:22:16.740Z"
+  },
+  "c8-008": {
+    "url": "https://patch.gg/blendi/hydro",
+    "attempted": "2026-12-24T07:22:17.179Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 91
+  },
+  "c8-001": {
+    "url": "https://solstice-lantern-drift.multiballer.chatgpt.site/",
+    "attempted": "2026-12-24T07:22:17.708Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 96,
+    "taken": "2026-12-24T07:22:17.708Z"
+  },
+  "c8-007": {
+    "url": "https://sunbreak-gt.vercel.app/",
+    "attempted": "2026-12-24T07:22:22.714Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 103,
+    "taken": "2026-12-24T07:22:22.714Z"
+  },
+  "c7-015": {
+    "url": "https://emerald-fable-f7hd.here.now/",
+    "attempted": "2026-12-24T07:22:24.305Z",
+    "status": "failed",
+    "reason": "HTTP 404"
+  },
+  "c8-003": {
+    "url": "https://www.aigameshare.com/games/paris-metro-driver?play=1&mode=fullscreen",
+    "attempted": "2026-12-24T07:22:26.734Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 99
+  },
+  "c7-020": {
+    "url": "https://rokumongames.com/play/apex-coast",
+    "attempted": "2026-12-24T07:22:32.262Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 106,
+    "taken": "2026-12-24T07:22:32.262Z"
+  },
+  "c7-012": {
+    "url": "https://racemycity.com/",
+    "attempted": "2026-12-24T07:22:57.332Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 105,
+    "taken": "2026-12-24T07:22:57.332Z"
+  },
+  "c7-017": {
+    "url": "https://app.usecrayon.ai/play/sol",
+    "attempted": "2026-12-24T07:23:01.484Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c7-018": {
+    "url": "https://app.usecrayon.ai/play/asgard-sunwing",
+    "attempted": "2026-12-24T07:23:01.490Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c7-014": {
+    "url": "https://ashenpass.com/",
+    "attempted": "2026-12-24T07:41:04.973Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c7-013": {
+    "url": "https://nailai-ai-dll.github.io/kowloon/",
+    "attempted": "2026-12-24T07:41:05.593Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c7-009": {
+    "url": "https://eternity-mart-night-shift.openai.chatgpt.site/",
+    "attempted": "2026-12-24T07:23:15.253Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 98,
+    "taken": "2026-12-24T07:23:15.253Z"
+  },
+  "c7-003": {
+    "url": "https://agoeldi.com/alpenrush/",
+    "attempted": "2026-12-24T07:23:32.265Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 111,
+    "taken": "2026-12-24T07:23:32.265Z"
+  },
+  "c7-010": {
+    "url": "https://joyce-pocket-cat.metricflare.chatgpt.site/",
+    "attempted": "2026-12-24T07:23:47.154Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 2
+  },
+  "c7-006": {
+    "url": "https://arena.gtsfun.com/",
+    "attempted": "2026-12-24T07:23:57.905Z",
+    "status": "ready",
+    "reason": "frame-5",
+    "score": 112,
+    "taken": "2026-12-24T07:23:57.905Z"
+  },
+  "c7-002": {
+    "url": "https://echo-bat-afterlight.kbanc.chatgpt.site/",
+    "attempted": "2026-12-24T07:23:57.982Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 97,
+    "taken": "2026-12-24T07:23:57.982Z"
+  },
+  "c7-005": {
+    "url": "https://opengame.io/@fate/og-warfare",
+    "attempted": "2026-12-24T07:40:59.404Z",
+    "status": "ready",
+    "reason": "frame-5",
+    "score": 119,
+    "taken": "2026-12-24T07:40:59.404Z"
+  },
+  "c7-007": {
+    "url": "https://www.astrocade.com/games/halcyon-reach/01M9MV9Y39CZA95YBFTSRQH3P0",
+    "attempted": "2026-12-24T07:23:58.533Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 0
+  },
+  "c7-001": {
+    "url": "https://abyssal.shwetakaushal.com/",
+    "attempted": "2026-12-24T07:24:18.317Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 103,
+    "taken": "2026-12-24T07:24:18.317Z"
+  },
+  "c6-018": {
+    "url": "https://volt-rush-9xc.pages.dev/",
+    "attempted": "2026-12-24T07:24:22.057Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 102,
+    "taken": "2026-12-24T07:24:22.057Z"
+  },
+  "c6-016": {
+    "url": "https://sepehr071.github.io/interstellar-tars/",
+    "attempted": "2026-12-24T07:24:22.778Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 75,
+    "taken": "2026-12-24T07:24:22.778Z"
+  },
+  "c6-015": {
+    "url": "https://rezait00.github.io/port-solana/",
+    "attempted": "2026-12-24T07:41:46.560Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 103,
+    "taken": "2026-12-24T07:41:46.560Z"
+  },
+  "c6-013": {
+    "url": "https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site/",
+    "attempted": "2026-12-24T07:24:32.904Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 93,
+    "taken": "2026-12-24T07:24:32.904Z"
+  },
+  "c6-011": {
+    "url": "https://lazy-man.kgy-production.xyz/",
+    "attempted": "2026-12-24T07:24:35.067Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 99,
+    "taken": "2026-12-24T07:24:35.067Z"
+  },
+  "c6-012": {
+    "url": "https://gems-cave-shooter.flourishingseal128.chatgpt.site/",
+    "attempted": "2026-12-24T07:24:35.218Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 94,
+    "taken": "2026-12-24T07:24:35.218Z"
+  },
+  "c6-010": {
+    "url": "https://kids.zseven.cn/choir/",
+    "attempted": "2026-12-24T07:24:41.485Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 131,
+    "taken": "2026-12-24T07:24:41.485Z"
+  },
+  "c6-019": {
+    "url": "https://www.astrocade.com/games/skyrift-sky-city-racing/01M9MGKR15QHM0BNX8JVHV96E6",
+    "attempted": "2026-12-24T07:24:44.810Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 1
+  },
+  "c6-009": {
+    "url": "https://kids.zseven.cn/detective/",
+    "attempted": "2026-12-24T07:24:45.916Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 131,
+    "taken": "2026-12-24T07:24:45.916Z"
+  },
+  "c6-007": {
+    "url": "https://tesana.com/game/fastlane-open-world-racing/play",
+    "attempted": "2026-12-24T07:41:24.146Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 78
+  },
+  "c6-005": {
+    "url": "https://alwayspriyesh.github.io/voidbloom/",
+    "attempted": "2026-12-24T07:24:50.257Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 103,
+    "taken": "2026-12-24T07:24:50.257Z"
+  },
+  "c6-008": {
+    "url": "https://tree-toppers.vercel.app/",
+    "attempted": "2026-12-24T07:24:52.388Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 122,
+    "taken": "2026-12-24T07:24:52.388Z"
+  },
+  "c6-004": {
+    "url": "https://bonjour-high.vercel.app/",
+    "attempted": "2026-12-24T07:24:55.488Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 111,
+    "taken": "2026-12-24T07:24:55.488Z"
+  },
+  "c5-019": {
+    "url": "https://trader-life-studio.scalygem256.chatgpt.site/",
+    "attempted": "2026-12-24T07:24:59.653Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 102,
+    "taken": "2026-12-24T07:24:59.653Z"
+  },
+  "c6-001": {
+    "url": "https://spanworks.vercel.app/",
+    "attempted": "2026-12-24T07:24:59.816Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 103,
+    "taken": "2026-12-24T07:24:59.816Z"
+  },
+  "c6-002": {
+    "url": "https://kowloon-afterimage.vercel.app/",
+    "attempted": "2026-12-24T07:25:00.353Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 103,
+    "taken": "2026-12-24T07:25:00.353Z"
+  },
+  "c5-018": {
+    "url": "https://rock-bottom-quarry.acoustichibiscus4.chatgpt.site/",
+    "attempted": "2026-12-24T07:25:00.593Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 107,
+    "taken": "2026-12-24T07:25:00.593Z"
+  },
+  "c5-011": {
+    "url": "https://vertical-tower-rpn.rpn24.chatgpt.site/",
+    "attempted": "2026-12-24T07:25:12.037Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 109,
+    "taken": "2026-12-24T07:25:12.037Z"
+  },
+  "c5-010": {
+    "url": "https://soft-landing.xxlog.chatgpt.site/",
+    "attempted": "2026-12-24T07:25:12.975Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 77,
+    "taken": "2026-12-24T07:25:12.975Z"
+  },
+  "c5-013": {
+    "url": "https://3ditions.com/watch/dune-oasis/",
+    "attempted": "2026-12-24T07:25:18.383Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 102
+  },
+  "c5-017": {
+    "url": "https://opengame.io/g/yskty5w7im",
+    "attempted": "2026-12-24T07:25:21.444Z",
+    "status": "ready",
+    "reason": "frame-4",
+    "score": 124,
+    "taken": "2026-12-24T07:25:21.444Z"
+  },
+  "c5-008": {
+    "url": "https://hyde-street-ball-lab.notf0208.chatgpt.site/",
+    "attempted": "2026-12-24T07:25:25.464Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 108,
+    "taken": "2026-12-24T07:25:25.464Z"
+  },
+  "c5-007": {
+    "url": "https://iron-harbor-city.notf0208.chatgpt.site/",
+    "attempted": "2026-12-24T07:25:28.687Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 100,
+    "taken": "2026-12-24T07:25:28.687Z"
+  },
+  "c5-009": {
+    "url": "https://second-sun-play.jimalos.chatgpt.site/",
+    "attempted": "2026-12-24T07:25:29.375Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 97,
+    "taken": "2026-12-24T07:25:29.375Z"
+  },
+  "c5-014": {
+    "url": "https://game.holymolly.ai/artifact/r/run_DkTLnOue3QWG/index.html?lang=en",
+    "attempted": "2026-12-24T07:25:38.023Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 104
+  },
+  "c5-002": {
+    "url": "https://pixel-pop.pages.dev/",
+    "attempted": "2026-12-24T07:26:19.041Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 48
+  },
+  "c5-004": {
+    "url": "https://riftfall-pi.vercel.app/",
+    "attempted": "2026-12-24T07:26:19.137Z",
+    "status": "ready",
+    "reason": "checked",
+    "taken": "2026-12-24T07:26:19.137Z"
+  },
+  "c5-006": {
+    "url": "https://web-app-100-site.pages.dev/apps/902/",
+    "attempted": "2026-12-24T07:26:19.763Z",
+    "status": "ready",
+    "reason": "frame-0",
+    "score": 91,
+    "taken": "2026-12-24T07:26:19.763Z"
+  },
+  "c4-016": {
+    "url": "https://gali-gali-market.vercel.app/",
+    "attempted": "2026-12-24T07:26:41.888Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 111,
+    "taken": "2026-12-24T07:26:41.888Z"
+  },
+  "c5-001": {
+    "url": "https://play-v121.workspace-999917.chatgpt.site/",
+    "attempted": "2026-12-24T07:26:43.266Z",
+    "status": "failed",
+    "reason": "timeout-or-browser"
+  },
+  "c4-015": {
+    "url": "https://slowlane-omega.vercel.app/",
+    "attempted": "2026-12-24T07:26:47.076Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 103,
+    "taken": "2026-12-24T07:26:47.076Z"
+  },
+  "c4-020": {
+    "url": "https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/",
+    "attempted": "2026-12-24T07:41:06.024Z",
+    "status": "ready",
+    "reason": "checked-frame-2",
+    "taken": "2026-12-24T07:26:41.271Z"
+  },
+  "c4-008": {
+    "url": "https://last-escape.julianwhatif.chatgpt.site/",
+    "attempted": "2026-12-24T07:27:06.875Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 105,
+    "taken": "2026-12-24T07:27:06.875Z"
+  },
+  "c4-014": {
+    "url": "https://changfeng-guizang.op7418.chatgpt.site/",
+    "attempted": "2026-12-24T07:27:14.177Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 107,
+    "taken": "2026-12-24T07:27:14.177Z"
+  },
+  "c4-017": {
+    "url": "https://www.astrocade.com/games/great-tomorrow-astrocade/01M9JKZ0SJNT9CH3GKP4P0WETY",
+    "attempted": "2026-12-24T07:27:14.538Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 0
+  },
+  "c4-005": {
+    "url": "https://training-by-jav.vercel.app/",
+    "attempted": "2026-12-24T07:27:17.050Z",
+    "status": "failed",
+    "reason": "HTTP 402"
+  },
+  "c4-009": {
+    "url": "https://windupbay.vercel.app/",
+    "attempted": "2026-12-24T07:28:04.475Z",
+    "status": "ready",
+    "reason": "checked",
+    "taken": "2026-12-24T07:28:04.475Z"
+  },
+  "c4-012": {
+    "url": "https://lazyluigi.github.io/BaroviAstra/",
+    "attempted": "2026-12-24T07:28:07.345Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 94,
+    "taken": "2026-12-24T07:28:07.345Z"
+  },
+  "c4-003": {
+    "url": "https://nekomori-ice.pages.dev/",
+    "attempted": "2026-12-24T07:28:08.235Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 106,
+    "taken": "2026-12-24T07:28:08.235Z"
+  },
+  "c4-007": {
+    "url": "https://skytide-abyss-731.tangguo.chatgpt.site/",
+    "attempted": "2026-12-24T07:28:16.926Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 105,
+    "taken": "2026-12-24T07:28:16.926Z"
+  },
+  "c4-004": {
+    "url": "https://starcream.space/",
+    "attempted": "2026-12-24T07:28:18.982Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 102,
+    "taken": "2026-12-24T07:28:18.982Z"
+  },
+  "c4-001": {
+    "url": "https://sixshotsheriff.com/",
+    "attempted": "2026-12-24T07:28:36.891Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 95,
+    "taken": "2026-12-24T07:28:36.891Z"
+  },
+  "c3-016": {
+    "url": "https://play-last-light.kumodeckreview.chatgpt.site",
+    "attempted": "2026-12-24T07:28:38.387Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "score": 104,
+    "taken": "2026-12-24T07:28:38.387Z"
+  },
+  "c3-019": {
+    "url": "https://swing.earthtojake.com/",
+    "attempted": "2026-12-24T07:42:18.176Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c4-002": {
+    "url": "https://strada-passo-sera.lexn8.chatgpt.site/",
+    "attempted": "2026-12-24T07:29:06.461Z",
+    "status": "ready",
+    "reason": "checked",
+    "taken": "2026-12-24T07:29:06.461Z"
+  },
+  "c3-015": {
+    "url": "https://1956.litbase.hu",
+    "attempted": "2026-12-24T07:29:10.292Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 92,
+    "taken": "2026-12-24T07:29:10.292Z"
+  },
+  "c3-014": {
+    "url": "https://formula.mindblown.ai",
+    "attempted": "2026-12-24T07:29:12.075Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 98,
+    "taken": "2026-12-24T07:29:12.075Z"
+  },
+  "c3-013": {
+    "url": "https://aigameshare.com/games/honeydrop-idle-pachinko?play=1&mode=fullscreen",
+    "attempted": "2026-12-24T07:29:14.767Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 77
+  },
+  "c3-012": {
+    "url": "https://aigameshare.com/games/tidal-coil-dragon-snake-game?play=1&mode=fullscreen",
+    "attempted": "2026-12-24T07:29:34.931Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 65
+  },
+  "c3-008": {
+    "url": "https://duskward-3js.vercel.app",
+    "attempted": "2026-12-24T07:29:38.008Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 85,
+    "taken": "2026-12-24T07:29:38.008Z"
+  },
+  "c3-009": {
+    "url": "https://gulmarg-kashmir.netlify.app",
+    "attempted": "2026-12-24T07:29:40.682Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 109,
+    "taken": "2026-12-24T07:29:40.682Z"
+  },
+  "c3-003": {
+    "url": "https://name-downtown-stunts.finance501456.chatgpt.site",
+    "attempted": "2026-12-24T07:29:45.765Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 107,
+    "taken": "2026-12-24T07:29:45.765Z"
+  },
+  "c3-005": {
+    "url": "https://everything-eater-3d.stunninglark33.chatgpt.site",
+    "attempted": "2026-12-24T07:29:46.513Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 97,
+    "taken": "2026-12-24T07:29:46.513Z"
+  },
+  "c3-007": {
+    "url": "https://sunbreak-skate-bay.toastydish.chatgpt.site",
+    "attempted": "2026-12-24T07:29:48.159Z",
+    "status": "ready",
+    "reason": "frame-4",
+    "score": 103,
+    "taken": "2026-12-24T07:29:48.159Z"
+  },
+  "c3-010": {
+    "url": "https://ikorodu-garage.pages.dev",
+    "attempted": "2026-12-24T07:29:53.441Z",
+    "status": "ready",
+    "reason": "frame-5",
+    "score": 105,
+    "taken": "2026-12-24T07:29:53.441Z"
+  },
+  "c2-020": {
+    "url": "https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/",
+    "attempted": "2026-12-24T07:30:20.519Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 102,
+    "taken": "2026-12-24T07:30:20.519Z"
+  },
+  "c2-018": {
+    "url": "https://admirable-profiterole-8df2f4.netlify.app",
+    "attempted": "2026-12-24T07:30:20.760Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 109,
+    "taken": "2026-12-24T07:30:20.760Z"
+  },
+  "c3-002": {
+    "url": "https://pixtown.asfarlab.fun",
+    "attempted": "2026-12-24T07:42:33.536Z",
+    "status": "review",
+    "reason": "quality",
+    "score": 32
+  },
+  "c2-014": {
+    "url": "https://kevintngo.github.io/stay-tuned/",
+    "attempted": "2026-12-24T07:30:31.571Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 99,
+    "taken": "2026-12-24T07:30:31.571Z"
+  },
+  "c2-016": {
+    "url": "https://bubbbly.com/games/konbini.html",
+    "attempted": "2026-12-24T07:30:33.220Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 104,
+    "taken": "2026-12-24T07:30:33.220Z"
+  },
+  "c3-001": {
+    "url": "https://jozi-rush-by-thami.thami.chatgpt.site",
+    "attempted": "2026-12-24T07:30:34.934Z",
+    "status": "ready",
+    "reason": "frame-4",
+    "score": 105,
+    "taken": "2026-12-24T07:30:34.934Z"
+  },
+  "c2-019": {
+    "url": "https://aigame.news/zh/games/pocket-fleet",
+    "attempted": "2026-12-24T07:30:37.031Z",
+    "status": "review",
+    "reason": "editor-check",
+    "score": 16
+  },
+  "c2-013": {
+    "url": "https://ygg.lanshuagent.com",
+    "attempted": "2026-12-24T07:30:43.179Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 113,
+    "taken": "2026-12-24T07:30:43.179Z"
+  },
+  "c2-010": {
+    "url": "https://astraboy-sky-circuit.vercel.app",
+    "attempted": "2026-12-24T07:30:44.498Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 98,
+    "taken": "2026-12-24T07:30:44.498Z"
+  },
+  "c2-005": {
+    "url": "https://metro-paris-simulator.openai.chatgpt.site",
+    "attempted": "2026-12-24T07:30:56.492Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 100,
+    "taken": "2026-12-24T07:30:56.492Z"
+  },
+  "c2-004": {
+    "url": "https://truco-argentino-pampa-arcade.firt.chatgpt.site",
+    "attempted": "2026-12-24T07:30:59.895Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "score": 96,
+    "taken": "2026-12-24T07:30:59.895Z"
+  },
+  "c2-008": {
+    "url": "https://bike.daracloud.uk",
+    "attempted": "2026-12-24T07:43:16.163Z",
+    "status": "review",
+    "reason": "quality",
+    "score": 33
+  },
+  "c2-007": {
+    "url": "https://patch.gg/blendi/the-wandering-house",
+    "attempted": "2026-12-24T07:31:27.997Z",
+    "status": "ready",
+    "reason": "frame-5",
+    "score": 90,
+    "taken": "2026-12-24T07:31:27.997Z"
+  },
+  "c2-006": {
+    "url": "https://sudestada.firt.chatgpt.site",
+    "attempted": "2026-12-24T07:42:18.595Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c1-020": {
+    "url": "https://ducksphere.com/game/duck-simulator",
+    "attempted": "2026-12-24T07:32:12.453Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 110,
+    "taken": "2026-12-24T07:32:12.453Z"
+  },
+  "c2-001": {
+    "url": "https://games.tslop.org/slopwater/",
+    "attempted": "2026-12-24T07:32:13.323Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 88,
+    "taken": "2026-12-24T07:32:13.323Z"
+  },
+  "c1-016": {
+    "url": "https://futsalife24-bot.github.io/echo-play/",
+    "attempted": "2026-12-24T07:32:13.522Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 102,
+    "taken": "2026-12-24T07:32:13.522Z"
+  },
+  "c1-019": {
+    "url": "https://railgun-drone-game.vercel.app",
+    "attempted": "2026-12-24T07:32:23.078Z",
+    "status": "ready",
+    "reason": "frame-4",
+    "score": 83,
+    "taken": "2026-12-24T07:32:23.078Z"
+  },
+  "c1-015": {
+    "url": "https://play-glasswork-home.notf0208.chatgpt.site",
+    "attempted": "2026-12-24T07:32:29.124Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 104,
+    "taken": "2026-12-24T07:32:29.124Z"
+  },
+  "c1-011": {
+    "url": "https://set-game-bay.vercel.app",
+    "attempted": "2026-12-24T07:33:21.885Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 101,
+    "taken": "2026-12-24T07:33:21.885Z"
+  },
+  "c1-007": {
+    "url": "https://vespers-requiem.tokengremlin.chatgpt.site",
+    "attempted": "2026-12-24T07:33:23.818Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "score": 107,
+    "taken": "2026-12-24T07:33:23.818Z"
+  },
+  "c1-013": {
+    "url": "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site",
+    "attempted": "2026-12-24T07:33:27.053Z",
+    "status": "ready",
+    "reason": "checked",
+    "taken": "2026-12-24T07:33:27.053Z"
+  },
+  "c1-006": {
+    "url": "https://foundry-shift.vraserx.chatgpt.site",
+    "attempted": "2026-12-24T07:42:19.008Z",
+    "status": "failed",
+    "reason": "HTTP 403"
+  },
+  "c1-005": {
+    "url": "https://koharu-village.pages.dev",
+    "attempted": "2026-12-24T07:33:39.552Z",
+    "status": "ready",
+    "reason": "checked",
+    "score": 112,
+    "taken": "2026-12-24T07:33:39.552Z"
+  }
+}

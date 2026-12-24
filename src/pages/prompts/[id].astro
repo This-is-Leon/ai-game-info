@@ -2,7 +2,7 @@
 import Layout from "../../components/Layout.astro";
 import { games, prompts, toPublic as link } from "../../lib/catalog";
 import { Grid, Save, Badge } from "../../components/Cards";
-import Sources from "../../components/Sources.astro";
+import { promptIntro } from "../../lib/catalog";
 import type { Prompt } from "../../lib/types";
 import { ArrowLeft, Copy, ExternalLink } from "lucide-react";
 export const getStaticPaths = () =>
@@ -12,7 +12,12 @@ const related = games.filter((g) => p.gameIds.includes(g.id));
 const full = p.rounds.every((r) => r.text);
 ---
 
-<Layout title={p.title} description={p.summary} current="prompts" visit={p.id}>
+<Layout
+  title={p.title}
+  description={promptIntro(p)}
+  current="prompts"
+  visit={p.id}
+>
   <div class="reader">
     <a class="back" href={link("prompts/")}>
       <ArrowLeft size={17} /> 提示词库
@@ -26,16 +31,14 @@ const full = p.rounds.every((r) => r.text);
       <div class="by">
         {p.author} · {p.language} · {p.kind} · {p.rounds.length} 条指令
       </div>
-      <p>{p.summary}</p>
+      <p>{promptIntro(p)}</p>
       {full && p.rounds.length > 1 && (
         <button class="primary" data-copy=".promptText">
           <Copy size={17} />
           复制整组
         </button>
       )}
-      {!full && (
-        <p class="hint">未确认转载许可的指令只展示索引，可到作者原帖阅读。</p>
-      )}
+      {!full && <p class="hint">本组指令可在原帖中阅读。</p>}
       {p.rounds.map((r, i) => (
         <section class="round">
           <h2>{p.rounds.length > 1 ? r.label : r.format}</h2>
@@ -52,7 +55,7 @@ const full = p.rounds.every((r) => r.text);
                 target="_blank"
                 rel="noopener noreferrer nofollow"
               >
-                查看原文 <ExternalLink size={14} />
+                查看原帖 <ExternalLink size={14} />
               </a>
               {r.text && (
                 <button class="copy" data-copy={"#text-" + i}>
@@ -65,7 +68,6 @@ const full = p.rounds.every((r) => r.text);
           {r.text && <pre class="promptText" id={"text-" + i}>{r.text}</pre>}
         </section>
       ))}
-      <Sources item={p} />
     </article>
     {related.length > 0 && (
       <section class="shelf">

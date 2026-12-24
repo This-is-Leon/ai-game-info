@@ -2,16 +2,6 @@
   "blockedIds": [],
   "blockedUrls": [],
   "approvedRepositories": [],
-  "editors": [
-    "c1-002",
-    "c6-003",
-    "c1-010",
-    "c2-017",
-    "c1-004",
-    "c3-018",
-    "c3-006",
-    "c1-009"
-  ],
   "referenceCovers": [
     "c1-002",
     "c3-018",

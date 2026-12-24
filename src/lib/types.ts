@@ -22,6 +22,13 @@ export type Game = RecordBase & {
   tags: string[];
   genre: string;
   image?: string;
+  description?: string;
+  teaser?: string;
+  focus?: string;
+  canCopy?: boolean;
+  captureStatus?: "ready" | "failed" | "review" | "pending";
+  capturedAt?: string;
+  recommendation?: string;
   status: "已确认可玩" | "页面可访问" | "访问异常" | "待核验";
   role: string;
   promptIds: string[];
@@ -55,6 +62,7 @@ export type DirectoryItem = Game | Prompt;
 export type PromptCard = Omit<Prompt, "rounds"> & {
   count: number;
   searchText: string;
+  excerpt: string;
   copyable: boolean;
 };
 export type Card = Game | PromptCard;

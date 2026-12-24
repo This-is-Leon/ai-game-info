@@ -44,21 +44,16 @@ window.addEventListener("keydown", (e) => {
   }
 });
 function fallback(node: EventTarget | null) {
-  if (
-    node instanceof HTMLImageElement &&
-    node.dataset.fallback &&
-    node.getAttribute("src") !== node.dataset.fallback
-  ) {
-    node.src = node.dataset.fallback;
-    node.alt = "分类插画";
+  if (node instanceof HTMLImageElement && node.dataset.shot) {
+    node.closest(".game")?.classList.add("compact");
+    node.closest<HTMLElement>(".shot,.poster")?.setAttribute("hidden", "");
+    node.closest(".gameDetail")?.classList.add("textOnly");
   }
 }
 document.addEventListener("error", (e) => fallback(e.target), true);
-document
-  .querySelectorAll<HTMLImageElement>("img[data-fallback]")
-  .forEach((i) => {
-    if (i.complete && !i.naturalWidth) fallback(i);
-  });
+document.querySelectorAll<HTMLImageElement>("img[data-shot]").forEach((i) => {
+  if (i.complete && !i.naturalWidth) fallback(i);
+});
 document.addEventListener("click", async (e) => {
   const el = (e.target as Element).closest<HTMLElement>("button,a");
   if (!el) return;

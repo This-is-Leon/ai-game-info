@@ -16,6 +16,10 @@ const browser = await puppeteer.launch({
 });
 const c = read<Catalog>("data/catalog.json", null!);
 const errors: string[] = [];
+const selection = read<{ featured: string[] }>(
+  "data/manual/selection.json",
+  null!,
+);
 mkdirSync("data/cache", { recursive: true });
 try {
   const page = await browser.newPage();
@@ -24,23 +28,21 @@ try {
   page.on("response", (r) => {
     if (r.url().startsWith(site) && r.status() >= 400) errors.push(r.url());
   });
-  await browser
-    .defaultBrowserContext()
-    .setPermission(
-      new URL(site).origin,
-      { permission: { name: "clipboard-read" }, state: "granted" },
-      {
-        permission: { name: "clipboard-write", allowWithoutSanitization: true },
-        state: "granted",
+  await browser.defaultBrowserContext().setPermission(
+    new URL(site).origin,
+    { permission: { name: "clipboard-read" }, state: "granted" },
+    {
+      permission: { name: "clipboard-write", allowWithoutSanitization: true },
+      state: "granted",
+    },
+    {
+      permission: {
+        name: "clipboard-write",
+        allowWithoutSanitization: false,
       },
-      {
-        permission: {
-          name: "clipboard-write",
-          allowWithoutSanitization: false,
-        },
-        state: "granted",
-      },
-    );
+      state: "granted",
+    },
+  );
   async function open(path = "") {
     const response = await page.goto(site + path, {
       waitUntil: "domcontentloaded",
@@ -65,14 +67,36 @@ try {
     );
   }
   for (const width of [1440, 390, 320, 768]) {
-    await page.setViewport({ width, height: width > 800 ? 950 : 844 });
+    await page.setViewport({
+      width,
+      height: width > 800 ? 950 : 844,
+      hasTouch: width < 500,
+    });
     await open();
     await fits();
     assert(await page.$(".hero"));
+    const slots = () =>
+      page.evaluate(() =>
+        ["slot0", "slot1", "slot2"].map(
+          (k) => document.querySelector<HTMLElement>("." + k)?.dataset.game,
+        ),
+      );
+    assert.deepEqual(await slots(), selection.featured.slice(0, 3));
+    assert.equal((await page.$$(".latest .visual")).length, 8);
+    assert.equal((await page.$$(".weekly .visual")).length, 3);
+    assert.equal(
+      await page.evaluate(
+        () =>
+          document.querySelectorAll(
+            'img[src*="genre-"],img[src*="/cover/"],.hero .sources',
+          ).length,
+      ),
+      0,
+    );
     await page.waitForFunction(() =>
       [
         ...document.querySelectorAll<HTMLImageElement>(
-          ".hero img,.shelf:nth-child(2) img",
+          ".hero [aria-hidden=false] img,.latest img",
         ),
       ].every((i) => i.naturalWidth > 0),
     );
@@ -81,8 +105,51 @@ try {
         path: width === 1440 ? "data/cache/wide.jpg" : "data/cache/phone.jpg",
         quality: 90,
       });
+    if (width === 1440) {
+      await page.click('button[aria-label="下一款"]');
+      assert.deepEqual(await slots(), selection.featured.slice(1, 4));
+      await page.keyboard.press("ArrowRight");
+      assert.deepEqual(await slots(), selection.featured.slice(2, 5));
+      await page.click(".markers button:last-child");
+      assert.deepEqual(await slots(), [
+        selection.featured.at(-1),
+        ...selection.featured.slice(0, 2),
+      ]);
+      await page.click('button[aria-label="下一款"]');
+      assert.deepEqual(await slots(), selection.featured.slice(0, 3));
+      await page.waitForSelector('[aria-label="播放轮播"]');
+      await page.click(".toggle");
+      await page.mouse.move(2, 2);
+      await page.waitForFunction(
+        (id) =>
+          document.querySelector<HTMLElement>(".slot0")?.dataset.game === id,
+        { timeout: 8500 },
+        selection.featured[1],
+      );
+      await page.hover(".slot0");
+      await new Promise((resolve) => setTimeout(resolve, 6300));
+      assert.deepEqual(await slots(), selection.featured.slice(1, 4));
+      await page.click('[aria-label="暂停轮播"]');
+      await page.mouse.move(2, 2);
+      await new Promise((resolve) => setTimeout(resolve, 6100));
+      assert.deepEqual(await slots(), selection.featured.slice(1, 4));
+    }
+    if (width === 390) {
+      await page.touchscreen.touchStart(310, 210);
+      await page.touchscreen.touchMove(90, 210);
+      await page.touchscreen.touchEnd();
+      await page.waitForFunction(
+        (id) =>
+          document.querySelector<HTMLElement>(".slot0")?.dataset.game === id,
+        {},
+        selection.featured[1],
+      );
+      assert.deepEqual(await slots(), selection.featured.slice(1, 4));
+    }
   }
-  console.log("✓ responsive home, cover art");
+  console.log(
+    "✓ desktop, tablet, phone, automatic cycle, pause, hover, keyboard, wrapping and swipe",
+  );
   await page.setViewport({ width: 1280, height: 850 });
   await open("games/");
   await fits();
@@ -93,10 +160,12 @@ try {
     () => document.querySelectorAll(".game").length === 48,
   );
   await page.click(".filters .pills button:last-child");
-  await page.waitForFunction(() =>
-    Array.from(document.querySelectorAll(".badge")).every((n) =>
-      n.textContent?.includes("Opus"),
-    ),
+  await page.waitForFunction(
+    () =>
+      document.querySelectorAll(".card .model").length > 0 &&
+      Array.from(document.querySelectorAll(".card .model")).every((n) =>
+        n.textContent?.includes("Opus"),
+      ),
   );
   assert((await page.$$(".game")).length > 0);
   await page.click(".controls .plain");
@@ -161,7 +230,36 @@ try {
   await fits();
   await open("games/?model=Claude%20Opus%205.6");
   await fits();
-  await page.waitForSelector(".badge.opus");
+  await page.waitForFunction(() =>
+    document.querySelector(".card .model")?.textContent?.includes("Opus"),
+  );
+  await open("games/c6-003/");
+  await fits();
+  assert(!(await page.$(".sources,.quiet,.poster small,.desc small")));
+  assert.equal((await page.$$(".shelf")).length, 1);
+  assert(
+    !(await page.evaluate(() =>
+      document.querySelector("main")?.textContent?.includes("来源检查"),
+    )),
+  );
+  await open("games/");
+  while (await page.$(".more")) {
+    await page.$eval(".more", (b) => (b as HTMLButtonElement).click());
+    await new Promise((r) => setTimeout(r, 70));
+  }
+  const sorted = await page.evaluate(() =>
+    [...document.querySelectorAll(".card.game")].map((el) =>
+      el.classList.contains("compact"),
+    ),
+  );
+  const first = sorted.indexOf(true);
+  assert(first > 0 && sorted.slice(first).every(Boolean));
+  assert(sorted.length >= 300);
+  await fits();
+  console.log(
+    "✓ clean details, text-only entries at end",
+    sorted.length - first,
+  );
   await open("about/");
   await fits();
   console.log(

@@ -1,23 +1,8 @@
-import {
-  Heart,
-  Play,
-  FileText,
-  ChevronRight,
-  MessageSquareText,
-  Layers,
-  Sparkles,
-  Asterisk,
-} from "lucide-react";
+import { Heart, ArrowUpRight, ChevronRight } from "lucide-react";
 import type { Card, Game, PromptCard, Model } from "../lib/types";
-import { cover, href } from "../lib/view";
+import { photo, href, titleOf, subtitle } from "../lib/view";
 export function Badge({ model }: { model: Model }) {
-  const isA = model.startsWith("GPT");
-  return (
-    <span className={"badge " + (isA ? "astra" : "opus")}>
-      {isA ? <Sparkles size={13} /> : <Asterisk size={16} />}
-      {model}
-    </span>
-  );
+  return <span className="model">{model}</span>;
 }
 export function Save({ id, large = false }: { id: string; large?: boolean }) {
   return (
@@ -28,69 +13,62 @@ export function Save({ id, large = false }: { id: string; large?: boolean }) {
       aria-label="加入收藏"
       aria-pressed="false"
     >
-      <Heart size={large ? 22 : 18} strokeWidth={2.5} />
+      <Heart size={large ? 20 : 18} strokeWidth={2} />
       {large && <span>收藏</span>}
     </button>
   );
 }
-export function GameCard({
-  item: g,
-  priority = false,
-}: {
-  item: Game;
-  priority?: boolean;
-}) {
-  const title =
-    g.shortTitle ||
-    g.title.split("（")[0].replace(/ Made with (?:Claude )?Opus 5\.6$/i, "");
-  const labels = [
-    g.genre,
-    ...g.tags.filter(
-      (t) => t !== g.genre && t !== "独立游戏" && t !== "浏览器",
-    ),
-  ];
+export function GameCard({ item: g, reason }: { item: Game; reason?: string }) {
+  const title = titleOf(g),
+    sub = subtitle(g);
   return (
-    <article className="card game">
-      <a href={href(g)} className="cardLink" title={g.title}>
-        <div className="shot">
-          <img
-            src={g.image || cover(g)}
-            data-fallback={cover(g)}
-            loading={priority ? "eager" : "lazy"}
-            width="600"
-            height="350"
-            referrerPolicy="no-referrer"
-            alt={g.image ? title + " 游戏截图" : ""}
-          />
-          <Badge model={g.model} />
-        </div>
+    <article
+      className={
+        "card game " +
+        (g.image ? "visual" : "compact") +
+        (reason ? " editorial" : "")
+      }
+    >
+      <a href={href(g)} className="cardLink">
+        {g.image && (
+          <div className="shot">
+            <img
+              src={photo(g, !!reason)}
+              data-shot="true"
+              loading="lazy"
+              alt=""
+              width="640"
+              height="360"
+              style={{ objectPosition: g.focus }}
+            />
+          </div>
+        )}
         <div className="cardBody">
           <h3>{title}</h3>
-          <div className="tags">
-            {labels.slice(0, g.promptIds.length ? 2 : 3).map((t) => (
-              <span key={t}>{t}</span>
-            ))}
-            {g.status === "访问异常" && <span>访问异常</span>}
-            {g.promptIds.length > 0 && (
-              <span className="hasPrompt">
-                <MessageSquareText size={13} />
-                提示词
-              </span>
-            )}
+          <div className="meta">
+            {sub && sub !== g.genre && <span>{sub}</span>}
+            <span>{g.genre}</span>
+            <Badge model={g.model} />
           </div>
+          {g.promptIds.length > 0 && (
+            <span className="hasPrompt">
+              {g.canCopy ? "提示词可复制" : "查看提示词原帖"}
+            </span>
+          )}
+          {reason && <p>{reason}</p>}
         </div>
       </a>
       <Save id={g.id} />
       <a
-        href={g.url}
         className="quickPlay"
+        href={g.url}
         target="_blank"
         rel="noopener noreferrer nofollow"
-        title="立即试玩"
         aria-label={"立即试玩 " + title}
         data-visit={g.id}
       >
-        <Play size={16} fill="currentColor" />
+        <span>试玩</span>
+        <ArrowUpRight size={19} />
       </a>
     </article>
   );
@@ -99,40 +77,26 @@ export function PromptItem({ item: p }: { item: PromptCard }) {
   return (
     <article className="card prompt">
       <a className="cardLink" href={href(p)}>
-        <div className="promptHead">
+        <div className="meta">
           <Badge model={p.model} />
-          <small>{p.language}</small>
+          <span>{p.language}</span>
         </div>
         <h3>{p.title}</h3>
-        <p>{p.summary}</p>
+        <p>{p.excerpt}</p>
         <div className="footline">
-          <span>
-            <FileText size={15} />
-            {p.kind}
+          <span>{p.kind}</span>
+          <span>{p.count} 条</span>
+          <span className={p.copyable ? "copyable" : ""}>
+            {p.copyable ? "可复制" : "查看原帖"}
           </span>
-          <span>
-            <Layers size={15} />
-            {p.count} 条
-          </span>
-          {p.copyable ? (
-            <span className="copyable">可复制</span>
-          ) : (
-            <span>{p.formats[0].includes("节选") ? "节选" : "原帖"}</span>
-          )}
-          <ChevronRight size={18} />
+          <ChevronRight size={16} />
         </div>
       </a>
       <Save id={p.id} />
     </article>
   );
 }
-export function Grid({
-  items,
-  priority = false,
-}: {
-  items: Card[];
-  priority?: boolean;
-}) {
+export function Grid({ items }: { items: Card[] }) {
   return (
     <div
       className={
@@ -141,7 +105,7 @@ export function Grid({
     >
       {items.map((i) =>
         i.type === "game" ? (
-          <GameCard key={i.id} item={i} priority={priority} />
+          <GameCard key={i.id} item={i} />
         ) : (
           <PromptItem key={i.id} item={i} />
         ),

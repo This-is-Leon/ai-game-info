@@ -1,0 +1,14 @@
+---
+import Layout from "../components/Layout.astro";
+import { toPublic as link } from "../lib/catalog";
+---
+
+<Layout title="页面未找到" current="error" noindex>
+  <section class="empty">
+    <img src={link("art/fei-search.svg")} width="150" alt="小绯" />
+    <h1>这个页面暂时找不到了</h1>
+    <a class="primary" href={link("games/")}>
+      返回游戏库
+    </a>
+  </section>
+</Layout>

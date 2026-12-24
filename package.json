@@ -1,7 +1,7 @@
 {
   "name": "ai-game-info",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
   "engines": {
     "node": ">=24.14.0"
@@ -9,19 +9,23 @@
   "scripts": {
     "dev": "astro dev",
     "sync": "tsx scripts/sync.ts",
-    "validate": "tsx scripts/validate.ts",
+    "validate": "tsx scripts/validate.ts && tsx scripts/media.ts validate",
     "build": "npm run validate && astro build",
     "preview": "astro preview",
     "test": "tsx --test tests/*.test.ts",
     "check": "astro check",
-    "smoke": "tsx tests/smoke.ts"
+    "smoke": "tsx tests/smoke.ts",
+    "capture": "tsx scripts/capture.ts",
+    "approve": "tsx scripts/media.ts approve"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.11",
     "astro": "^7.5.3",
+    "ipaddr.js": "^2.5.0",
     "lucide-react": "^1.96.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
     "yaml": "^2.9.1"
   },
   "devDependencies": {

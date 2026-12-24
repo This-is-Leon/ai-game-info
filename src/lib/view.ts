@@ -11,7 +11,15 @@ export const gen = [
   "冒险",
   "体育",
 ];
-export const cover = (g: Game) => root + "cover/" + g.id + ".svg";
+export const photo = (g: Game, hd = false) =>
+  g.image?.startsWith("https://")
+    ? g.image
+    : root + "screens/" + g.id + (hd ? "" : "-sm") + ".webp";
+export const titleOf = (g: Game) =>
+  g.shortTitle ||
+  g.title.split("（")[0].replace(/ Made with (?:Claude )?Opus 5\.6$/i, "");
+export const subtitle = (g: Game) =>
+  g.teaser || g.title.split("（")[1]?.replace("）", "") || "";
 export const href = (item: Card) =>
   root + (item.type === "game" ? "games/" : "prompts/") + item.id + "/";
 export const prefix = "kaiwan:1:";
@@ -39,7 +47,7 @@ export function matchText(i: Card, query: string) {
     i.model,
     i.summary,
     ...(i.type === "game"
-      ? [i.shortTitle, i.genre, ...i.tags]
+      ? [i.shortTitle, i.description, i.teaser, i.genre, ...i.tags]
       : [i.kind, i.language, ...i.formats, i.searchText]),
   ]
     .join(" ")

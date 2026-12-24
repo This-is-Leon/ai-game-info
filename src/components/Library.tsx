@@ -7,6 +7,7 @@ import {
   Gamepad2,
   MessageSquareText,
 } from "lucide-react";
+import { sortCards } from "../lib/selection";
 import { models, type Card } from "../lib/types";
 import { matchText, records, root, write } from "../lib/view";
 import { Grid } from "./Cards";
@@ -102,7 +103,10 @@ export default function Library({
     if (i.type === "game")
       return (
         (!genre || genre === i.genre) &&
-        (!has || (has === "有提示词") === !!i.promptIds.length)
+        (!has ||
+          (has === "可复制"
+            ? i.canCopy
+            : (has === "有提示词") === !!i.promptIds.length))
       );
     return (
       (!kind || kind === i.kind) &&
@@ -114,9 +118,7 @@ export default function Library({
     );
   });
   if (saved) results.sort((a, b) => ids.indexOf(a.id) - ids.indexOf(b.id));
-  else if (sort === "最早收录")
-    results.sort((a, b) => a.added.localeCompare(b.added));
-  else results.sort((a, b) => b.added.localeCompare(a.added));
+  else results.sort((a, b) => sortCards(a, b, sort === "最早收录"));
   const visible = results.slice(0, n);
   useEffect(() => {
     window.dispatchEvent(new Event("collection"));
@@ -213,7 +215,7 @@ export default function Library({
             <>
               {select("genre", "全部玩法", [...new Set(category)])}
               {select("range", "全部时间", ["1", "3", "7", "30"])}
-              {select("has", "提示词状态", ["有提示词", "无提示词"])}
+              {select("has", "提示词状态", ["有提示词", "可复制", "无提示词"])}
             </>
           )}
           {prompts && (
@@ -272,7 +274,14 @@ export default function Library({
         <Grid items={visible} />
       ) : (
         <div className="empty">
-          <img width="85" src={root + "art/logo.svg"} alt="" />
+          <img
+            width="145"
+            src={
+              root +
+              (saved && !ids.length ? "art/fei-wave.svg" : "art/fei-search.svg")
+            }
+            alt="小绯"
+          />
           <h2>
             {saved && !ids.length
               ? historyView

@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: '17 1 * * *'
   workflow_dispatch:
+    inputs:
+      retry:
+        type: boolean
+        description: Retry up to four unavailable games immediately
+        default: false
 
 permissions:
   contents: read
@@ -12,9 +17,74 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  build:
+  collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Sync public data
+        if: github.event_name != 'push'
+        run: npm run sync
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Report source health
+        if: always() && github.event_name != 'push'
+        run: |
+          node -e 'for(const r of require("./data/cache/last-run.json").report)console.log("- " + r.source + " " + r.state)' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: directory
+          path: |
+            data/catalog.json
+            data/feeds.json
+          retention-days: 1
+  photos:
+    needs: collect
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: directory
+          path: data
+      - run: npm ci
+      - name: Capture new or overdue games in isolated Chrome profiles
+        env:
+          CHECK_RETRIES: ${{ inputs.retry }}
+        run: |
+          if [ "$CHECK_RETRIES" = true ]; then
+            npm run capture -- --daily --retry --workers=2 --limit=4 --minutes=6
+          else
+            npm run capture -- --daily --workers=2 --limit=12 --minutes=6
+          fi
+      - run: npx --no-install tsx scripts/media.ts package
+      - uses: actions/upload-artifact@v7
+        with:
+          name: photos
+          path: data/cache/incoming
+          retention-days: 1
+  build:
+    needs: [collect, photos]
+    if: ${{ !cancelled() && needs.collect.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
     permissions:
       contents: write
       pages: read
@@ -26,16 +96,19 @@ jobs:
           cache: npm
       - uses: actions/configure-pages@v6
         id: pages
+      - uses: actions/download-artifact@v8
+        with:
+          name: directory
+          path: data
       - run: npm ci
-      - name: Collect changes and reuse known-good data on partial failure
-        if: github.event_name != 'push'
-        run: npm run sync
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
-      - name: Report source health
-        if: always() && github.event_name != 'push'
-        run: |
-          node -e 'for(const r of require("./data/cache/last-run.json").report)console.log("- " + r.source + " " + r.state)' >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/download-artifact@v8
+        if: needs.photos.result == 'success'
+        with:
+          name: photos
+          path: data/cache/incoming
+      - name: Validate screenshot changes before import
+        if: needs.photos.result == 'success'
+        run: npx --no-install tsx scripts/media.ts import
       - run: npm test
       - run: npm run check
       - run: npm run build
@@ -44,11 +117,11 @@ jobs:
       - name: Keep the last validated snapshot
         if: github.event_name != 'push'
         run: |
-          git add -- data/catalog.json data/feeds.json
+          git add -- data/catalog.json data/feeds.json data/shots.json public/screens/
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "Refresh the public game and prompt index"
+            git commit -m "Refresh the public game, screenshot and prompt index"
             git push origin HEAD:main
           fi
       - uses: actions/upload-pages-artifact@v5
@@ -56,6 +129,7 @@ jobs:
           path: dist
   deploy:
     needs: build
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
     permissions:
       pages: write

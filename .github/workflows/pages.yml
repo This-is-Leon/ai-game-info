@@ -1,4 +1,4 @@
-name: Update and publish Kaiwan Island
+name: Update and publish AI Game Atlas
 on:
   push:
     branches: [main]

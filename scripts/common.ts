@@ -153,7 +153,7 @@ export async function request(
       Authorization: "Bearer " + process.env.GITHUB_TOKEN,
     };
   const res = await fetch(url, {
-    headers: { "User-Agent": "KaiwanDao/1.0", ...headers },
+    headers: { "User-Agent": "AI-Game-Atlas/2.0", ...headers },
     redirect: "error",
     signal: AbortSignal.timeout(22000),
   });

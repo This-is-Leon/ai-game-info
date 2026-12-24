@@ -20,7 +20,7 @@ interface Props {
 const {
   title,
   current = "",
-  description = "开玩岛收录 GPT-6.3 Astra 与 Claude Opus 5.6 制作的 AI 游戏和开发提示词。发现新作、试玩原作、收藏开发灵感。",
+  description = "AI 游戏图鉴收录 GPT-6.3 Astra 与 Claude Opus 5.6 制作的 AI 游戏和开发提示词。发现新作、试玩原作、收藏开发灵感。",
   visit,
   noindex,
 } = Astro.props;
@@ -30,7 +30,7 @@ const nav = [
   ["prompts", "提示词库", MessageSquareText],
   ["saved", "我的收藏", Heart],
 ] as const;
-const full = title + " · 开玩岛";
+const full = title + " · AI 游戏图鉴";
 ---
 
 <!doctype html>
@@ -38,22 +38,44 @@ const full = title + " · 开玩岛";
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content="#ff5145" />
+    <meta name="theme-color" content="#D93242" />
     <title>{full}</title>
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:site_name" content="AI 游戏图鉴 · AI Game Atlas" />
+    <meta
+      property="og:image"
+      content={new URL(link("art/lili-share.jpg"), Astro.site).href}
+    />
+    <meta property="og:image:alt" content="栗栗在工作室里试玩游戏" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta property="og:title" content={full} />
     <meta property="og:description" content={description} />
     <meta name="referrer" content="no-referrer" />
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
-    <link rel="icon" href={link("art/fei.svg")} type="image/svg+xml" />
+    {[32, 64].map((n) => (
+      <link
+        rel="icon"
+        type="image/png"
+        sizes={n + "x" + n}
+        href={link("art/lili-" + n + ".png")}
+      />
+    ))}
+    <link rel="apple-touch-icon" href={link("art/lili-180.png")} />
   </head>
   <body data-visit-page={visit}>
     <header class="top">
       <div class="wrap topInner">
-        <a class="brand" href={link()} aria-label="开玩岛首页">
-          <img src={link("art/fei.svg")} width="48" height="44" alt="" />
-          开玩岛
+        <a class="brand" href={link()} aria-label="AI 游戏图鉴首页">
+          <img
+            src={link("art/lili-avatar.webp")}
+            width="48"
+            height="44"
+            alt=""
+          />
+          <span class="wordmark">
+            <b>AI</b> 游戏图鉴
+          </span>
         </a>
         <nav aria-label="主导航">
           {nav.map(([id, label, Icon]) => (
@@ -87,10 +109,17 @@ const full = title + " · 开玩岛";
       <div class="wrap">
         <div>
           <a href={link()} class="brand">
-            <img width="34" height="32" alt="" src={link("art/fei.svg")} />
-            开玩岛
+            <img
+              width="34"
+              height="32"
+              alt=""
+              src={link("art/lili-avatar.webp")}
+            />
+            <span class="wordmark">
+              <b>AI</b> 游戏图鉴
+            </span>
           </a>
-          <span>独立 AI 游戏与提示词图鉴</span>
+          <span>和栗栗一起，探索 AI 游戏世界。</span>
         </div>
         <div>
           <span>
@@ -107,7 +136,16 @@ const full = title + " · 开玩岛";
         </div>
       </div>
     </footer>
-    <div role="status" id="notice"></div>
+    <div role="status" id="notice">
+      <img
+        src={link("art/lili-like.webp")}
+        alt=""
+        height="62"
+        width="52"
+        hidden
+      />
+      <span></span>
+    </div>
     <script src="../lib/actions.ts"></script>
   </body>
 </html>

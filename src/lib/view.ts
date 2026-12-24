@@ -22,6 +22,7 @@ export const subtitle = (g: Game) =>
   g.teaser || g.title.split("（")[1]?.replace("）", "") || "";
 export const href = (item: Card) =>
   root + (item.type === "game" ? "games/" : "prompts/") + item.id + "/";
+// Keep the existing browser storage namespace across brand changes.
 export const prefix = "kaiwan:1:";
 export function records(key: string): string[] {
   try {

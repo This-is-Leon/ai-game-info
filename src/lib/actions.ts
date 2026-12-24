@@ -1,8 +1,9 @@
 import { records, write } from "./view";
 let timer: number;
-function tip(message: string) {
+function tip(message: string, saved = false) {
   const t = document.getElementById("notice")!;
-  t.textContent = message;
+  t.querySelector("span")!.textContent = message;
+  t.querySelector("img")!.hidden = !saved;
   t.classList.add("visible");
   clearTimeout(timer);
   timer = window.setTimeout(() => t.classList.remove("visible"), 2000);
@@ -65,7 +66,10 @@ document.addEventListener("click", async (e) => {
       "saved",
       take ? a.filter((i) => i !== save) : [save, ...a],
     );
-    tip(ok ? (take ? "已取消收藏" : "已加入我的收藏") : "浏览器未允许保存收藏");
+    tip(
+      ok ? (take ? "已取消收藏" : "已加入我的收藏") : "浏览器未允许保存收藏",
+      ok && !take,
+    );
     mark();
   }
   if (id) visit(id);

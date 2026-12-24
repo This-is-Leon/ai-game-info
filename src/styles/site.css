@@ -2,13 +2,15 @@
   box-sizing: border-box;
 }
 :root {
-  --accent: #e4343e;
-  --ink: #202124;
+  --accent: #d93242;
+  --ink: #382a29;
+  --honey: #ebae50;
+  --jade: #409a79;
   --muted: #676869;
   --soft: #f1f0eb;
   --line: #e5e4df;
   color: var(--ink);
-  background: #fcfbf8;
+  background: #fcfaf6;
   font-family:
     "Inter", "Helvetica Neue", Arial, "PingFang SC", "Noto Sans SC",
     "Microsoft YaHei", sans-serif;
@@ -1561,5 +1563,435 @@ footer a {
   }
   .slot0 .featureMeta {
     font-size: 11px;
+  }
+}
+/* AI Game Atlas */
+.wordmark {
+  display: inline-block;
+  color: var(--ink);
+  letter-spacing: -0.036em;
+  font-weight: 700;
+}
+.wordmark b {
+  color: var(--accent);
+  font-weight: 800;
+  letter-spacing: -0.048em;
+}
+.brand img {
+  object-fit: contain;
+}
+#notice {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+#notice img {
+  object-fit: contain;
+  margin: -30px 0 -9px -11px;
+  align-self: flex-end;
+}
+.picks-banner {
+  width: 100%;
+  background: linear-gradient(172deg, #c9e3fa 0%, #e7f2fc 49%, #fff4e6);
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: 220px;
+  aspect-ratio: 1240/300;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+.picks-banner picture {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 76%;
+  z-index: -1;
+  mask-image: linear-gradient(90deg, black 61%, transparent 100%);
+}
+.picks-banner picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 12%;
+}
+.picks-copy {
+  padding: 16px 2% 16px 0;
+  margin-left: 56%;
+  max-width: 43%;
+  color: var(--ink);
+}
+.eyebrow {
+  color: #922635;
+  font:
+    700 13px/1.45 "Helvetica Neue",
+    Arial,
+    sans-serif;
+  letter-spacing: 0.17em;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.eyebrow:before {
+  content: "";
+  height: 3px;
+  width: 26px;
+  background: var(--honey);
+  border-radius: 8px;
+}
+.picks-copy h2 {
+  font-size: clamp(32px, 3.6vw, 50px);
+  margin: 9px 0 14px;
+  letter-spacing: -0.035em;
+}
+.picks-copy p,
+.prompt-lead p,
+.prompt-guide p,
+.lili-choice p {
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.8;
+  color: #443734;
+}
+.prompt-lead img,
+.lili-choice img,
+.empty img {
+  object-fit: contain;
+  flex: none;
+}
+.prompt-lead p,
+.prompt-guide p,
+.lili-choice p {
+  font-size: 15px;
+  color: #605250;
+  margin-top: 5px;
+}
+.prompt-lead > a {
+  white-space: nowrap;
+}
+.prompt-guide,
+.lili-choice {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #fff0e3;
+  padding: 14px 28px;
+  margin: 0 0 26px;
+  overflow: hidden;
+  border-radius: 16px;
+}
+.prompt-guide img {
+  margin: -6px 0 -36px;
+  object-fit: contain;
+  align-self: flex-end;
+  flex: none;
+  order: 3;
+}
+.prompt-guide strong,
+.lili-choice strong {
+  font-size: 18px;
+  font-weight: 650;
+}
+.prompt-guide button {
+  margin-left: auto;
+  white-space: nowrap;
+  color: #a82231;
+  font-weight: 600;
+  border: 1px solid #dba59a;
+  border-radius: 10px;
+  font-size: 14px;
+  padding: 10px 16px;
+}
+.prompt-guide button[aria-pressed="true"],
+.prompt-guide button:hover {
+  color: white;
+  background: #ba2b37;
+  border-color: transparent;
+}
+.lili-choice {
+  margin-top: 34px;
+  max-width: 900px;
+  background: #fff1df;
+}
+.lili-choice strong {
+  color: #a62632;
+}
+.meet-lili {
+  display: flex;
+  align-items: center;
+  gap: 6%;
+  padding: 32px 6%;
+  border-radius: 20px;
+  margin: 38px 0;
+  background: linear-gradient(120deg, #ffebcd, #fff6e8 50%, #fff1ed);
+}
+.meet-lili img {
+  width: 29%;
+  height: auto;
+  flex: none;
+  object-fit: contain;
+}
+.meet-lili .eyebrow {
+  font-size: 12px;
+}
+.about .meet-lili h2 {
+  font-size: 32px;
+  margin: 10px 0 7px;
+}
+.meet-lili small {
+  color: #9b482b;
+  font-size: 20px;
+  letter-spacing: 0.02em;
+}
+.meet-lili strong {
+  font-size: 14px;
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+  color: #674631;
+}
+.meet-lili strong:before {
+  content: "";
+  border-radius: 50%;
+  background: var(--jade);
+  width: 8px;
+  height: 8px;
+}
+.about .meet-lili p {
+  margin: 13px 0 0;
+  color: #4b3632;
+  line-height: 1.8;
+}
+.empty h2 {
+  font-size: clamp(18px, 2vw, 22px);
+  line-height: 1.6;
+  text-wrap: balance;
+}
+@media (max-width: 940px) {
+  .topInner {
+    gap: 18px;
+  }
+  .topInner nav {
+    gap: 18px;
+  }
+  .topInner .brand {
+    font-size: 21px;
+  }
+  .topInner .brand img {
+    width: 43px;
+    height: 41px;
+  }
+  .picks-copy {
+    margin-left: 53%;
+    max-width: 46%;
+  }
+  .picks-copy p {
+    font-size: 14px;
+  }
+  .picks-banner {
+    min-height: 202px;
+  }
+  .prompt-lead {
+    gap: 12px;
+  }
+}
+@media (min-width: 721px) and (max-width: 800px) {
+  .searchTop {
+    width: 165px;
+  }
+  .searchTop input {
+    font-size: 12px;
+  }
+  .topInner nav {
+    gap: 14px;
+  }
+}
+@media (max-width: 720px) {
+  .topInner {
+    gap: 4px;
+  }
+  .topInner .brand {
+    font-size: 20px;
+  }
+  .topInner nav {
+    gap: 10px;
+  }
+  .searchTop {
+    width: 45%;
+  }
+  .prompt-lead {
+    display: grid;
+    grid-template-columns: 53px 1fr auto;
+    position: relative;
+    margin-bottom: 19px;
+  }
+  .prompt-lead img {
+    width: 53px;
+    height: 70px;
+  }
+  .prompt-lead > div {
+    grid-column: 2/4;
+  }
+  .prompt-lead > a {
+    position: absolute;
+    top: 1px;
+    right: 0;
+    font-size: 13px;
+  }
+  .prompt-lead p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  .prompt-guide,
+  .lili-choice {
+    padding: 16px;
+    gap: 12px;
+  }
+  .prompt-guide {
+    display: grid;
+    grid-template-columns: 1fr 100px;
+    column-gap: 4px;
+  }
+  .prompt-guide img {
+    grid-area: 1/2/3/3;
+    width: 112px;
+    height: 186px;
+    margin: 0 -11px -26px 0;
+    justify-self: end;
+    max-width: none;
+  }
+  .prompt-guide button {
+    margin-left: 0;
+    width: max-content;
+    padding: 7px 12px;
+    font-size: 13px;
+  }
+  .prompt-guide p,
+  .lili-choice p {
+    font-size: 13px;
+  }
+  .prompt-guide strong,
+  .lili-choice strong {
+    font-size: 16px;
+  }
+  .meet-lili {
+    padding: 24px 5%;
+    gap: 4%;
+  }
+  .about .meet-lili p {
+    font-size: 14px;
+  }
+  .lili-choice img {
+    width: 52px;
+    height: auto;
+  }
+  .empty img {
+    width: 124px;
+  }
+}
+@media (max-width: 640px) {
+  .picks-banner {
+    aspect-ratio: auto;
+    display: block;
+    background: #fff1de;
+    border-radius: 14px;
+    margin-bottom: 18px;
+  }
+  .picks-banner picture {
+    display: block;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1.65;
+    mask-image: none;
+  }
+  .picks-banner picture img {
+    object-position: 50% 0;
+  }
+  .picks-copy {
+    padding: 16px 20px 19px;
+    margin: 0;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+  }
+  .picks-copy h2 {
+    font-size: 24px;
+    order: -1;
+    margin: 0;
+  }
+  .picks-copy .eyebrow {
+    font-size: 11px;
+    gap: 9px;
+  }
+  .picks-copy .eyebrow:before {
+    width: 16px;
+  }
+  .picks-copy p {
+    flex-basis: 100%;
+    line-height: 1.65;
+  }
+  .picks-copy br {
+    display: block;
+  }
+  .meet-lili {
+    flex-direction: column;
+    gap: 18px;
+    padding: 24px;
+  }
+  .meet-lili img {
+    width: 145px;
+  }
+  .about .meet-lili h2 {
+    font-size: 27px;
+  }
+  .topInner .brand img {
+    width: 40px;
+    height: 37px;
+  }
+  .topInner .brand {
+    font-size: 19px;
+  }
+  .wordmark {
+    letter-spacing: -0.04em;
+  }
+}
+@media (max-width: 365px) {
+  .topInner .brand {
+    font-size: 17px;
+    gap: 4px;
+  }
+  .searchTop {
+    padding: 0 7px;
+    gap: 4px;
+    width: 44%;
+  }
+  .searchTop input {
+    font-size: 11px;
+  }
+  .topInner .brand img {
+    width: 36px;
+    height: 34px;
+  }
+  .prompt-lead {
+    grid-template-columns: 43px 1fr auto;
+    gap: 7px;
+  }
+  .prompt-lead img {
+    width: 43px;
+  }
+  .prompt-lead h2 {
+    font-size: 19px;
+  }
+  .prompt-lead > a {
+    font-size: 12px;
+  }
+  .prompt-guide {
+    grid-template-columns: 1fr 85px;
+  }
+  .prompt-guide img {
+    width: 94px;
+    height: 158px;
   }
 }

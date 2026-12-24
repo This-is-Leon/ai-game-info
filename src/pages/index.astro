@@ -24,11 +24,14 @@ const featured = promptCards
   .slice(0, 3);
 ---
 
-<Layout title="发现 AI 游戏与提示词">
+<Layout
+  title="AI Game Atlas"
+  description="和栗栗一起，探索 AI 游戏世界。试玩精选网页游戏，发现 GPT-6.3 Astra 与 Claude Opus 5.6 的游戏创作提示词。"
+>
   <FeaturedCarousel client:load items={picks} />
   <section class="shelf latest">
     <div class="sectionTitle">
-      <h2>最新上岛</h2>
+      <h2>最新游戏</h2>
       <div class="modelShortcuts">
         {models.map((m) => (
           <a href={link("games/?model=" + encodeURIComponent(m))}>{m}</a>
@@ -41,15 +44,31 @@ const featured = promptCards
     <Grid items={newest} />
   </section>
   <section class="shelf weekly">
-    <div class="sectionTitle">
-      <img
-        src={link("art/fei-wave.svg")}
-        alt="小绯推荐"
-        width="54"
-        height="64"
-        loading="lazy"
-      />
-      <h2>本周值得玩</h2>
+    <div class="picks-banner">
+      <picture>
+        <source
+          media="(max-width: 640px)"
+          srcset={link("art/lili-studio-mobile.webp")}
+        />
+        <img
+          src={link("art/lili-studio.webp")}
+          width="1920"
+          height="1080"
+          loading="lazy"
+          alt="栗栗在窗边试玩掌机游戏"
+        />
+      </picture>
+      <div class="picks-copy">
+        <div class="eyebrow" lang="en">
+          LILI'S PICKS
+        </div>
+        <h2>栗栗推荐</h2>
+        <p>
+          这周我又发现了几款舍不得关掉的游戏。
+          <br />
+          挑了三款，快来看看！
+        </p>
+      </div>
     </div>
     <div class="grid thirds">
       {weekly.map((g) => (
@@ -72,8 +91,18 @@ const featured = promptCards
     </div>
   </section>
   <section class="shelf">
-    <div class="sectionTitle">
-      <h2>提示词精选</h2>
+    <div class="sectionTitle prompt-lead">
+      <img
+        src={link("art/lili-code.webp")}
+        alt="栗栗在写代码"
+        width="69"
+        height="82"
+        loading="lazy"
+      />
+      <div>
+        <h2>提示词精选</h2>
+        <p>有些游戏，真的只差一个好点子。看看这些创作者是怎么开头的吧。</p>
+      </div>
       <a href={link("prompts/")}>
         提示词库 <ChevronRight />
       </a>

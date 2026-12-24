@@ -75,6 +75,30 @@ try {
     await open();
     await fits();
     assert(await page.$(".hero"));
+    assert((await page.title()).includes("AI 游戏图鉴"));
+    assert.equal(
+      await page.$eval(".top .wordmark", (el) => el.textContent?.trim()),
+      "AI 游戏图鉴",
+    );
+    assert.equal(
+      await page.$eval(".picks-copy h2", (el) => el.textContent),
+      "栗栗推荐",
+    );
+    await page.$eval(".picks-banner img", async (el) => {
+      await (el as HTMLImageElement).decode();
+    });
+    assert.equal(
+      await page.$eval(".picks-banner img", (el) =>
+        (el as HTMLImageElement).currentSrc.includes("-mobile"),
+      ),
+      width <= 640,
+    );
+    assert(
+      await page.$eval(
+        ".top .brand img",
+        (el) => (el as HTMLImageElement).naturalWidth > 0,
+      ),
+    );
     const slots = () =>
       page.evaluate(() =>
         ["slot0", "slot1", "slot2"].map(
@@ -151,6 +175,15 @@ try {
     "✓ desktop, tablet, phone, automatic cycle, pause, hover, keyboard, wrapping and swipe",
   );
   await page.setViewport({ width: 1280, height: 850 });
+  await open("saved/");
+  await page.waitForSelector('.empty img[src$="lili-cake.webp"]');
+  await page.click(".pageTitle .pills button:last-child");
+  await page.waitForSelector('.empty img[src$="lili-play.webp"]');
+  await open("search/?q=xxxzzzznonmatching123");
+  await page.waitForSelector('.empty img[src$="lili-search.webp"]');
+  await open("games/c19-015/");
+  assert(await page.$('.lili-choice img[src$="lili-star.webp"]'));
+  await page.evaluate(() => localStorage.removeItem("kaiwan:1:recent"));
   await open("games/");
   await fits();
   await page.screenshot({ path: "data/cache/library.jpg", quality: 87 });
@@ -189,6 +222,16 @@ try {
   assert(play[2]?.startsWith("https://"));
   await page.click(".save");
   await page.waitForSelector('[aria-pressed="true"].save');
+  await page.waitForSelector(
+    '#notice.visible img[src$="lili-like.webp"]:not([hidden])',
+  );
+  assert(
+    await page.evaluate(() =>
+      JSON.parse(localStorage.getItem("kaiwan:1:saved") || "[]").includes(
+        "c1-002",
+      ),
+    ),
+  );
   await page.click(".game .cardLink");
   await page.waitForSelector(".gameDetail");
   assert(await page.$(".prompt a"));
@@ -260,7 +303,16 @@ try {
     "✓ clean details, text-only entries at end",
     sorted.length - first,
   );
+  await open("prompts/");
+  await page.click(".prompt-guide button");
+  await page.waitForSelector(".prompt-guide button[aria-pressed=true]");
+  assert((await page.$$(".prompt")).length > 0);
+  assert.equal(
+    (await page.$$(".copyable")).length,
+    (await page.$$(".prompt")).length,
+  );
   await open("about/");
+  assert(await page.$('.meet-lili img[src$="lili-portrait.webp"]'));
   await fits();
   console.log(
     "✓ prompt filters, group and single copy, cross-library search and model URLs",

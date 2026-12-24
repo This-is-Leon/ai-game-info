@@ -1,8 +1,10 @@
-# 开玩岛
+# AI 游戏图鉴 · AI Game Atlas
+
+和栗栗一起，探索 AI 游戏世界。
 
 独立的中文 AI 游戏与开发提示词图鉴。浏览者不需要账号，点击试玩在新标签页打开作者原作。收藏与最近浏览保存在本机浏览器。
 
-[浏览开玩岛](https://this-is-leon.github.io/ai-game-info/) · [纠错与下架](https://github.com/This-is-Leon/ai-game-info/issues/new)
+[浏览 AI 游戏图鉴](https://this-is-leon.github.io/ai-game-info/) · [纠错与下架](https://github.com/This-is-Leon/ai-game-info/issues/new)
 
 ## 本地运行
 
@@ -49,7 +51,7 @@ npm run smoke
 
 ## 2.0 图片与编辑
 
-首页精选顺序、每周推荐、锁定画面和焦点在 data/manual/selection.json。首页只选择有实图的项目，最新上岛与另外两栏去重。同日尽量交替模型和玩法。data/manual/descriptions.json 按游戏编号保存中文副标题与展示简介。作者资料、收录信息和原始索引仍保存在数据层，前台集中在关于与致谢页。
+首页精选顺序、每周推荐、锁定画面和焦点在 data/manual/selection.json。首页只选择有实图的项目，最新游戏与另外两栏去重。同日尽量交替模型和玩法。data/manual/descriptions.json 按游戏编号保存中文副标题与展示简介。作者资料、收录信息和原始索引仍保存在数据层，前台集中在关于与致谢页。
 
 需要本机 Chrome，可设置 CHROME_PATH。采集任务启动独立的临时浏览器环境，关闭下载、拒绝私有网络目标和非读取请求。请在无凭据的独立运行环境执行。游戏请求不会经过发布进程。
 

@@ -62,6 +62,21 @@ const more = games
       </div>
     </div>
   </article>
+  {g.recommendation && (
+    <aside class="lili-choice">
+      <img
+        src={link("art/lili-star.webp")}
+        alt="举起星星的栗栗"
+        width="68"
+        height="94"
+        loading="lazy"
+      />
+      <div>
+        <strong>栗栗推荐</strong>
+        <p>{g.recommendation}</p>
+      </div>
+    </aside>
+  )}
   {related.length > 0 && (
     <section class="shelf">
       <div class="sectionTitle">

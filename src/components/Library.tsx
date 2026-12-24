@@ -180,6 +180,31 @@ export default function Library({
           </div>
         )}
       </header>
+      {prompts && (
+        <aside className="prompt-guide">
+          <img
+            src={root + "art/lili-guide.webp"}
+            alt="栗栗手持游戏机"
+            width="93"
+            height="152"
+          />
+          <div>
+            <strong>想把点子做成游戏？</strong>
+            <p>
+              选一条「可复制」的提示词，试着把主角、场景和目标换成你的想法。
+            </p>
+          </div>
+          <button
+            type="button"
+            aria-pressed={format === "可复制"}
+            onClick={() =>
+              change({ format: format === "可复制" ? "" : "可复制" })
+            }
+          >
+            {format === "可复制" ? "显示全部形式" : "只看可复制"}
+          </button>
+        </aside>
+      )}
       <div className="filters">
         <div className="filterRow">
           <label className="searchBox">
@@ -278,16 +303,20 @@ export default function Library({
             width="145"
             src={
               root +
-              (saved && !ids.length ? "art/fei-wave.svg" : "art/fei-search.svg")
+              (saved && !ids.length
+                ? historyView
+                  ? "art/lili-play.webp"
+                  : "art/lili-cake.webp"
+                : "art/lili-search.webp")
             }
-            alt="小绯"
+            alt="栗栗"
           />
           <h2>
             {saved && !ids.length
               ? historyView
-                ? "还没有浏览记录"
-                : "还没有收藏"
-              : "没有找到匹配的内容"}
+                ? "还没开过一局？来看看最新游戏吧！"
+                : "这里还空着呢。先去挑几款喜欢的游戏吧！"
+              : "咦，这款我还没发现。换个关键词再找找？"}
           </h2>
           {saved && !ids.length ? (
             <a className="primary" href={root + "games/"}>

@@ -1,14 +1,6 @@
 ---
-import {
-  House,
-  Gamepad2,
-  MessageSquareText,
-  Heart,
-  Search,
-  Clock3,
-  ArrowUpRight,
-} from "lucide-react";
-import { toPublic as link, updated } from "../lib/catalog";
+import { Heart, Search, Cable, ArrowUpRight } from "lucide-react";
+import { toPublic as link } from "../lib/catalog";
 import "../styles/site.css";
 interface Props {
   title: string;
@@ -25,10 +17,11 @@ const {
   noindex,
 } = Astro.props;
 const nav = [
-  ["", "首页", House],
-  ["games", "游戏库", Gamepad2],
-  ["prompts", "提示词库", MessageSquareText],
-  ["saved", "我的收藏", Heart],
+  ["", "首页"],
+  ["games", "游戏库"],
+  ["playable-ads", "可玩广告游戏"],
+  ["prompts", "提示词库"],
+  ["saved", "我的收藏"],
 ] as const;
 const full = title + " · AI 游戏图鉴";
 ---
@@ -78,12 +71,12 @@ const full = title + " · AI 游戏图鉴";
           </span>
         </a>
         <nav aria-label="主导航">
-          {nav.map(([id, label, Icon]) => (
+          {nav.map(([id, label]) => (
             <a
               href={link(id ? id + "/" : "")}
               aria-current={current === id ? "page" : undefined}
             >
-              {id === "saved" && <Icon size={17} strokeWidth={2} />}
+              {id === "saved" && <Heart size={17} strokeWidth={2} />}
               {label}
             </a>
           ))}
@@ -122,10 +115,10 @@ const full = title + " · AI 游戏图鉴";
           <span>和栗栗一起，探索 AI 游戏世界。</span>
         </div>
         <div>
-          <span>
-            <Clock3 size={14} /> 更新于 {updated.slice(0, 10)}
-          </span>
-          <a href={link("about/")}>关于与致谢</a>
+          <a href={link("mcp/")}>
+            <Cable size={15} /> MCP 接入
+          </a>
+          {current && <a href={link("about/")}>关于与致谢</a>}
           <a
             href="https://github.com/This-is-Leon/ai-game-info/issues/new"
             target="_blank"

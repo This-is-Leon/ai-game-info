@@ -50,10 +50,11 @@ export function matchText(i: Card, query: string) {
     ...(i.type === "game"
       ? [i.shortTitle, i.description, i.teaser, i.genre, ...i.tags]
       : [i.kind, i.language, ...i.formats, i.searchText]),
-  ]
-    .join(" ")
-    .normalize("NFKC")
-    .toLowerCase();
+  ].join(" ");
+  return matches(text, query);
+}
+export function matches(value: string, query: string) {
+  const text = value.normalize("NFKC").toLowerCase();
   return query
     .normalize("NFKC")
     .trim()

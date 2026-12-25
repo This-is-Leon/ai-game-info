@@ -7,3 +7,4 @@ data/cache/
 *.tmp
 *.log
 .test-browser/
+public/ai-game-atlas-mcp-*.tgz

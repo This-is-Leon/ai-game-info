@@ -1,0 +1,13 @@
+{
+  "name": "ai-game-atlas-mcp",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "bin": { "ai-game-atlas-mcp": "server.mjs" },
+  "files": ["server.mjs"],
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "zod": "4.6.7"
+  }
+}

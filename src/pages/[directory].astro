@@ -1,5 +1,6 @@
 ---
 import Layout from "../components/Layout.astro";
+import { playables } from "../lib/playables";
 import Library from "../components/Library";
 import { games, promptCards, updated } from "../lib/catalog";
 export function getStaticPaths() {
@@ -27,5 +28,11 @@ const items =
   current={mode}
   noindex={mode === "saved" || mode === "search"}
 >
-  <Library client:load mode={mode} items={items} today={updated.slice(0, 10)} />
+  <Library
+    client:load
+    mode={mode}
+    items={items}
+    ads={mode === "search" ? playables : undefined}
+    today={updated.slice(0, 10)}
+  />
 </Layout>

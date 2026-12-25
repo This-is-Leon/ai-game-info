@@ -10,6 +10,9 @@ import {
 import { sortCards } from "../lib/selection";
 import { models, type Card } from "../lib/types";
 import { matchText, records, root, write } from "../lib/view";
+import type { Playable } from "../lib/playables";
+import { PlayableRows, matchesAd } from "./PlayableList";
+import FilterSelect from "./FilterSelect";
 import { Grid } from "./Cards";
 type Mode = "games" | "prompts" | "saved" | "search";
 const initial = {
@@ -35,10 +38,12 @@ function parse() {
 }
 export default function Library({
   items,
+  ads = [],
   mode,
   today,
 }: {
   items: Card[];
+  ads?: Playable[];
   mode: Mode;
   today: string;
 }) {
@@ -119,24 +124,25 @@ export default function Library({
   });
   if (saved) results.sort((a, b) => ids.indexOf(a.id) - ids.indexOf(b.id));
   else results.sort((a, b) => sortCards(a, b, sort === "最早收录"));
+  const adResults =
+    !model && (!type || type === "ad")
+      ? ads.filter((ad) => matchesAd(ad, q))
+      : [];
   const visible = results.slice(0, n);
   useEffect(() => {
     window.dispatchEvent(new Event("collection"));
   }, [n, filters, ids.length]);
   function select(field: keyof Filters, label: string, values: string[]) {
     return (
-      <select
-        aria-label={label}
+      <FilterSelect
+        label={label}
         value={filters[field]}
-        onChange={(e) => change({ [field]: e.target.value })}
-      >
-        <option value="">{label}</option>
-        {values.map((v) => (
-          <option value={v} key={v}>
-            {field === "range" ? "近 " + v + " 天" : v}
-          </option>
-        ))}
-      </select>
+        options={["", ...values].map((v) => [
+          v,
+          !v ? label : field === "range" ? "近 " + v + " 天" : v,
+        ])}
+        onChange={(v) => change({ [field]: v })}
+      />
     );
   }
   const category = items.flatMap((i) => (i.type === "game" ? [i.genre] : []));
@@ -217,7 +223,9 @@ export default function Library({
                   ? "搜索游戏、作者、玩法"
                   : prompts
                     ? "搜索提示词、作者、关键词"
-                    : "搜索游戏和提示词"
+                    : saved
+                      ? "搜索游戏和提示词"
+                      : "搜索游戏、提示词和广告案例"
               }
               value={q}
               onChange={(e) => change({ q: e.target.value })}
@@ -228,7 +236,9 @@ export default function Library({
               <button
                 key={m}
                 aria-pressed={m === model}
-                onClick={() => change({ model: m })}
+                onClick={() =>
+                  change({ model: m, type: m && type === "ad" ? "" : type })
+                }
               >
                 {m || "全部模型"}
               </button>
@@ -270,23 +280,28 @@ export default function Library({
             </>
           )}
           {!games && !prompts && (
-            <select
-              aria-label="内容类型"
+            <FilterSelect
+              label="内容类型"
               value={type}
-              onChange={(e) => change({ type: e.target.value })}
-            >
-              <option value="">全部内容</option>
-              <option value="game">游戏</option>
-              <option value="prompt">提示词</option>
-            </select>
+              options={[
+                ["", "全部内容"],
+                ["game", "游戏"],
+                ["prompt", "提示词"],
+                ...(saved ? [] : [["ad", "可玩广告游戏"] as [string, string]]),
+              ]}
+              onChange={(type) =>
+                change({ type, model: type === "ad" ? "" : model })
+              }
+            />
           )}
-          {!saved && select("sort", "最新收录", ["最早收录"])}
+          {!saved && type !== "ad" && select("sort", "最新收录", ["最早收录"])}
           <button className="plain" onClick={() => change({ ...initial, tab })}>
             <RotateCcw size={15} />
             重置
           </button>
           <span className="total" aria-live="polite">
-            共 {results.length} {games ? "款游戏" : prompts ? "组提示词" : "项"}
+            共 {results.length + adResults.length}{" "}
+            {games ? "款游戏" : prompts ? "组提示词" : "项"}
           </span>
         </div>
       </div>
@@ -297,7 +312,7 @@ export default function Library({
       )}
       {visible.length ? (
         <Grid items={visible} />
-      ) : (
+      ) : adResults.length ? null : (
         <div className="empty">
           <img
             width="145"
@@ -331,6 +346,15 @@ export default function Library({
             </button>
           )}
         </div>
+      )}
+      {adResults.length > 0 && (
+        <section className={visible.length ? "shelf" : ""}>
+          <div className="sectionTitle">
+            <h2>可玩广告游戏</h2>
+            <a href={root + "playable-ads/"}>全部案例</a>
+          </div>
+          <PlayableRows items={adResults} />
+        </section>
       )}
       {results.length > n && (
         <button className="more" onClick={() => count(n + 24)}>

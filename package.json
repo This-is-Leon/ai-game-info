@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "astro dev",
     "sync": "tsx scripts/sync.ts",
+    "sync:ads": "tsx scripts/sync-ads.ts",
     "validate": "tsx scripts/validate.ts && tsx scripts/media.ts validate",
     "build": "npm run validate && astro build",
     "preview": "astro preview",
@@ -16,10 +17,15 @@
     "check": "astro check",
     "smoke": "tsx tests/smoke.ts",
     "capture": "tsx scripts/capture.ts",
-    "approve": "tsx scripts/media.ts approve"
+    "approve": "tsx scripts/media.ts approve",
+    "pack:mcp": "npm pack --workspace=ai-game-atlas-mcp --pack-destination public --silent",
+    "predev": "npm run pack:mcp",
+    "prebuild": "npm run pack:mcp",
+    "mcp": "node mcp/server.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.11",
+    "@radix-ui/react-select": "^2.5.1",
     "astro": "^7.5.3",
     "ipaddr.js": "^2.5.0",
     "lucide-react": "^1.96.0",
@@ -30,6 +36,7 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@modelcontextprotocol/client": "^2.6.0",
     "@types/node": "^24.19.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
@@ -45,5 +52,8 @@
       "css-what": "8.1.0",
       "domutils": "4.1.2"
     }
-  }
+  },
+  "workspaces": [
+    "mcp"
+  ]
 }

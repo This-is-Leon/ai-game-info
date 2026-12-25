@@ -85,7 +85,13 @@ document.addEventListener("click", async (e) => {
     if (!text) return;
     try {
       await navigator.clipboard.writeText(text);
-      tip(nodes.length > 1 ? "已复制整组提示词" : "已复制提示词");
+      tip(
+        copy === "#mcp-config"
+          ? "已复制 MCP 配置"
+          : nodes.length > 1
+            ? "已复制整组提示词"
+            : "已复制提示词",
+      );
     } catch {
       const range = document.createRange();
       range.selectNodeContents(nodes[0]);

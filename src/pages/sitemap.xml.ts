@@ -7,6 +7,8 @@ export const GET: APIRoute = ({ site }) =>
         "",
         "games/",
         "prompts/",
+        "playable-ads/",
+        "mcp/",
         "about/",
         ...games.map((g) => "games/" + g.id + "/"),
         ...prompts.map((p) => "prompts/" + p.id + "/"),

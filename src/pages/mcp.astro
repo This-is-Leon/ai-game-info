@@ -1,0 +1,112 @@
+---
+import { Copy, Download } from "lucide-react";
+import Layout from "../components/Layout.astro";
+import { toPublic } from "../lib/catalog";
+import pkg from "../../mcp/package.json";
+const data = toPublic("api/v1/catalog.json");
+const archive = toPublic(pkg.name + "-" + pkg.version + ".tgz");
+const config = JSON.stringify(
+  {
+    mcpServers: {
+      "ai-game-atlas": {
+        command: "npx",
+        args: [
+          "--yes",
+          new URL(archive, Astro.site).href,
+          new URL(data, Astro.site).href,
+        ],
+      },
+    },
+  },
+  null,
+  2,
+);
+const tools = [
+  ["search_games", "按游戏名、作者、玩法或模型搜索游戏，获取试玩链接。"],
+  ["search_prompts", "按关键词、语言或用途搜索提示词，可只看可复制的内容。"],
+  [
+    "list_playable_ads",
+    "按市场和素材形式查询游戏截图、广告视频链接、投放数据和来源。",
+  ],
+  ["list_ad_reports", "查找近期国内外游戏投放报告和原文链接。"],
+  ["get_item", "用搜索结果中的 ID 获取详情、原文链接和关联条目。"],
+];
+---
+
+<Layout
+  current="mcp"
+  title="MCP 接入"
+  description="通过 MCP 查询 AI 游戏图鉴的游戏、提示词和可玩广告案例，或下载公开 JSON 数据。"
+>
+  <article class="reader about">
+    <h1>MCP 接入</h1>
+    <p>
+      让 AI
+      助手直接查询游戏、开发提示词和可玩广告案例。只读访问，无需密钥。收藏和浏览记录始终留在你的浏览器里。
+    </p>
+    <section class="round">
+      <div class="row">
+        <h2>连接客户端</h2>
+        <button class="copy" data-copy="#mcp-config">
+          <Copy size={15} /> 复制配置
+        </button>
+      </div>
+      <p>
+        安装 Node.js 20 或更高版本，在支持 stdio 的 MCP 客户端里添加以下 JSON
+        配置，保存后重新连接。首次运行时，npx 会从本站下载并启动
+        <a href={archive}>本地服务包</a>。
+      </p>
+      <pre id="mcp-config" class="promptText">{config}</pre>
+      <p>
+        试着问助手「找出国内消除类游戏的试玩广告案例，列出投放数据和出处。」
+      </p>
+    </section>
+    <h2>可用工具</h2>
+    <dl>
+      {tools.map(([name, description]) => (
+        <div>
+          <dt>
+            <code>{name}</code>
+          </dt>
+          <dd>{description}</dd>
+        </div>
+      ))}
+    </dl>
+    <div class="row">
+      <a href={data} download="ai-game-atlas.json">
+        <Download size={16} />
+        下载公开数据（JSON）
+      </a>
+      <a href={toPublic("about/")}>数据来源与授权</a>
+    </div>
+  </article>
+</Layout>
+<style>
+  .round h2 {
+    margin: 0;
+  }
+  #mcp-config {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+  dl {
+    margin: 16px 0 24px;
+  }
+  dl div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    border-bottom: 1px solid var(--line);
+    padding: 14px 0;
+    line-height: 1.6;
+    font-size: 15px;
+  }
+  dt {
+    width: 175px;
+    font-weight: 600;
+  }
+  dd {
+    margin: 0;
+    color: var(--muted);
+  }
+</style>

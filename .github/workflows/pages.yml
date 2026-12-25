@@ -29,6 +29,19 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - name: Discover ad reports and check existing media
+        if: github.event_name != 'push'
+        continue-on-error: true
+        timeout-minutes: 4
+        run: npm run sync:ads
+      - name: Save ad review queue separately from the public site
+        if: github.event_name != 'push' && hashFiles('data/cache/ad-review.json') != ''
+        continue-on-error: true
+        uses: actions/upload-artifact@v7
+        with:
+          name: ad-review
+          path: data/cache/ad-review.json
+          retention-days: 14
       - name: Sync public data
         if: github.event_name != 'push'
         run: npm run sync
@@ -44,6 +57,7 @@ jobs:
           path: |
             data/catalog.json
             data/feeds.json
+            data/ad-reports.json
           retention-days: 1
   photos:
     needs: collect
@@ -117,7 +131,7 @@ jobs:
       - name: Keep the last validated snapshot
         if: github.event_name != 'push'
         run: |
-          git add -- data/catalog.json data/feeds.json data/shots.json public/screens/
+          git add -- data/catalog.json data/feeds.json data/ad-reports.json data/shots.json public/screens/
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

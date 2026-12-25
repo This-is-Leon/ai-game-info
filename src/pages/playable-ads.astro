@@ -1,0 +1,89 @@
+---
+import reports from "../../data/ad-reports.json";
+import { ArrowUpRight } from "lucide-react";
+import Layout from "../components/Layout.astro";
+import PlayableList from "../components/PlayableList";
+import { playables } from "../lib/playables";
+---
+
+<Layout
+  current="playable-ads"
+  title="可玩广告游戏"
+  description="查看国内和海外可玩广告游戏的投放表现、统计范围和原始案例。"
+>
+  <header class="pageTitle">
+    <h1>可玩广告游戏</h1>
+  </header>
+  {reports.length > 0 && (
+    <details class="ad-reports">
+      <summary>近期投放报告</summary>
+      <div class="report-columns">
+        {["国内", "海外"].map((market) => (
+          <section>
+            <h2>{market}</h2>
+            {reports
+              .filter((r) => r.market === market)
+              .map((report) => (
+                <a href={report.url} target="_blank" rel="noopener noreferrer">
+                  <time datetime={report.date}>{report.date.slice(5)}</time>
+                  <span>{report.title}</span>
+                  <ArrowUpRight size={14} />
+                </a>
+              ))}
+          </section>
+        ))}
+      </div>
+    </details>
+  )}
+  <PlayableList client:load items={playables} />
+</Layout>
+
+<style>
+  .ad-reports {
+    margin: -8px 0 22px;
+    font-size: 14px;
+  }
+  summary {
+    cursor: pointer;
+    width: fit-content;
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .report-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    margin: 16px 0;
+    padding: 20px;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+  }
+  h2 {
+    font-size: 17px;
+    margin-bottom: 8px;
+  }
+  .report-columns a {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 12px;
+    line-height: 1.55;
+    padding: 9px 0;
+    overflow-wrap: anywhere;
+  }
+  .report-columns a + a {
+    border-top: 1px solid var(--line);
+  }
+  time {
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  @media (max-width: 760px) {
+    .report-columns {
+      grid-template-columns: 1fr;
+      padding: 14px;
+    }
+  }
+</style>

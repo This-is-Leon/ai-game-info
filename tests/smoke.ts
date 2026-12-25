@@ -2,6 +2,7 @@ import puppeteer from "puppeteer-core";
 import assert from "node:assert/strict";
 import { existsSync, mkdirSync } from "node:fs";
 import { read } from "../scripts/common";
+import { playables } from "../src/lib/playables";
 import type { Catalog } from "../src/lib/types";
 const site = process.env.TEST_SITE || "http://127.0.0.1:4321/ai-game-info/";
 const chrome = [
@@ -58,6 +59,19 @@ try {
         ),
     );
   }
+  async function selectFilter(label: string, option: string) {
+    await page.click('.filter-select[aria-label="' + label + '"]');
+    await page.waitForSelector(".filter-option");
+    const target = await page.$$(".filter-option");
+    for (const item of target) {
+      if ((await item.evaluate((el) => el.textContent)) === option) {
+        await item.click();
+        await page.waitForSelector(".filter-menu", { hidden: true });
+        return;
+      }
+    }
+    assert.fail(option);
+  }
   async function fits() {
     assert(
       await page.evaluate(
@@ -75,6 +89,13 @@ try {
     await open();
     await fits();
     assert(await page.$(".hero"));
+    assert(await page.$('nav a[href$="/playable-ads/"]'));
+    assert(
+      !(await page.$eval("footer", (el) =>
+        /更新于|关于与致谢/.test(el.textContent || ""),
+      )),
+    );
+    assert(await page.$('footer a[href$="/issues/new"]'));
     assert((await page.title()).includes("AI 游戏图鉴"));
     assert.equal(
       await page.$eval(".top .wordmark", (el) => el.textContent?.trim()),
@@ -202,7 +223,17 @@ try {
   );
   assert((await page.$$(".game")).length > 0);
   await page.click(".controls .plain");
-  await page.select('select[aria-label="提示词状态"]', "有提示词");
+  await page.focus('.filter-select[aria-label="全部玩法"]');
+  await page.keyboard.press("Enter");
+  await page.waitForSelector(".filter-option[data-state=checked]:focus");
+  await page.keyboard.press("ArrowDown");
+  await page.waitForSelector(".filter-option[data-state=unchecked]:focus");
+  await page.keyboard.press("Enter");
+  await page.waitForFunction(() =>
+    new URLSearchParams(location.search).has("genre"),
+  );
+  await page.click(".controls .plain");
+  await selectFilter("提示词状态", "有提示词");
   await page.waitForFunction(
     () =>
       document.querySelectorAll(".game").length ===
@@ -265,7 +296,7 @@ try {
   await fits();
   await open("prompts/");
   await fits();
-  await page.select('select[aria-label="全部形式"]', "可复制");
+  await selectFilter("全部形式", "可复制");
   await page.waitForSelector(".copyable");
   await open("search/?q=Mossmere");
   await page.waitForSelector(".prompt");
@@ -310,6 +341,86 @@ try {
   assert.equal(
     (await page.$$(".copyable")).length,
     (await page.$$(".prompt")).length,
+  );
+  await open("playable-ads/");
+  await fits();
+  await page.click(".ad-reports summary");
+  await page.waitForSelector(".ad-reports[open] a");
+  await fits();
+  await page.click(".ad-reports summary");
+  assert.equal((await page.$$(".case-row")).length, playables.length);
+  assert.equal((await page.$$(".case-cover img")).length, playables.length);
+  const media = playables.find((ad) => ad.id === "ad-whiteout")!;
+  assert.equal(
+    await page.$eval("#ad-whiteout .case-links a", (el) =>
+      el.getAttribute("href"),
+    ),
+    media.mediaUrl,
+  );
+  await page.click("#ad-whiteout .case-cover");
+  await page.waitForSelector("dialog[open] video");
+  assert.equal(
+    await page.$eval("dialog video", (el) => el.getAttribute("src")),
+    media.mediaUrl,
+  );
+  await page.keyboard.press("Escape");
+  await page.waitForSelector("dialog", { hidden: true });
+  await page.click("#ad-pixel-city .case-links button");
+  await page.waitForSelector('dialog[open] a[href*="bilibili.com/video/"]');
+  await page.click(".ad-close");
+  await selectFilter("素材形式", "试玩动图");
+  assert.equal(
+    (await page.$$(".case-row")).length,
+    playables.filter((a) => a.media === "gif").length,
+  );
+  await selectFilter("素材形式", "全部素材");
+  await page.click(".case-controls .pills button:last-child");
+  await page.waitForFunction(
+    () => new URLSearchParams(location.search).get("market") === "海外",
+  );
+  assert.equal(
+    (await page.$$(".case-row")).length,
+    playables.filter((a) => a.market === "海外").length,
+  );
+  await page.type(".case-controls input", "Whiteout");
+  await page.waitForFunction(
+    () => document.querySelectorAll(".case-row").length === 1,
+  );
+  await page.click(".case-controls .pills button:nth-child(2)");
+  await page.waitForSelector(".empty button");
+  await page.click(".empty button");
+  await page.waitForSelector(".case-row");
+  await open("search/?q=Whiteout");
+  await page.waitForSelector("#ad-whiteout");
+  await selectFilter("内容类型", "可玩广告游戏");
+  await fits();
+  assert.equal((await page.$$(".case-row")).length, 1);
+  await open("mcp/");
+  await fits();
+  await page.click(".copy");
+  await page.waitForSelector("#notice.visible");
+  const config = JSON.parse(
+    await page.evaluate(() => navigator.clipboard.readText()),
+  ).mcpServers["ai-game-atlas"];
+  assert.equal(config.command, "npx");
+  const paths = config.args.slice(1).map((s: string) => new URL(s).pathname);
+  assert.equal(paths[1], new URL("api/v1/catalog.json", site).pathname);
+  const archive = await fetch(new URL(paths[0], site));
+  assert.equal(archive.status, 200);
+  assert.equal(Buffer.from(await archive.arrayBuffer()).readUInt16BE(), 0x1f8b);
+  const api = await (await fetch(new URL(paths[1], site))).json();
+  assert.equal(api.games.length, c.games.length);
+  assert.equal(api.prompts.length, c.prompts.length);
+  assert.equal(api.playableAds.length, playables.length);
+  for (const [i, ad] of playables.entries()) {
+    assert.equal(api.playableAds[i].mediaUrl, ad.mediaUrl);
+    assert.equal(
+      new URL(api.playableAds[i].image).pathname,
+      new URL(ad.image, site).pathname,
+    );
+  }
+  console.log(
+    "✓ playable ad search, market filter, MCP configuration, package and public data",
   );
   await open("about/");
   assert(await page.$('.meet-lili img[src$="lili-portrait.webp"]'));

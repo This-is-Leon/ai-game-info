@@ -18,6 +18,7 @@ npm run dev
 | 命令 | 用途 |
 | --- | --- |
 | npm run sync | 采集、校验并更新数据，需要联网 |
+| npm run sync:ads | 同步近期游戏投放报告索引，检查素材链接并生成待核对清单 |
 | npm run validate | 校验链接、类型、双向关联和快照一致性 |
 | npm test | 离线回归测试 |
 | npm run check | 检查 TypeScript 和 Astro 页面 |
@@ -66,3 +67,22 @@ npm run smoke
 图片格式为高清 WebP 1440 × 900 与列表 WebP 640 × 360。脚本轮询加载状态、可见进度条、图像亮度、颜色分布和局部细节，等待两次有效采样，慢速模式单站最多等待 110 秒。拒绝空白和验证页，对可疑的跳转、名称和低细节画面标记待复核。原始取样只存于本地忽略目录 data/cache/photos。data/shots.json 中 attempted 是最后尝试时间，taken 是上次有效图片的采集时间。若地址发生变化，旧图不再展示。人工排除的 editor-check 画面仅由明确重试处理。
 
 每日工作流分为同步、只读截图、构建、发布。截图任务优先处理新作，再重试上次尝试已超过三天的条目，每次最多十二款。截图环境不持有仓库写入凭据。只有图片及其索引差量会交给构建任务，后者校验游戏编号、URL、图片格式、尺寸及内容。捕获任务失败时沿用有效快照。原站拒绝访问时保持文字条目或沿用此前核对过的实图。
+
+## 可玩广告游戏与 MCP
+
+- /playable-ads/ 收录按投放市场划分的国内、海外案例。data/manual/ad-videos.json 维护每款游戏的广告链接、展示顺序、监测信息和截图来源，src/lib/playables.ts 补充独立投放报告。public/ad-shots/ 保存 560 × 400 的 WebP 预览图，文件名取条目 ID 去掉 ad- 前缀。视频来自外部原站，点击后才加载。报告中的游戏整体数据和单条视频数据分开标注。游戏案例经人工核对，投放报告链接每日同步。来源只给出披露日期时，页面标注“披露”。不同样本和周期的投放消耗、预估曝光和回报率不可直接比较。
+- 在页脚打开「MCP 接入」，复制适用于 stdio 客户端的配置。GitHub Pages 发布静态 JSON 和版本化的 npm 压缩包，npx 在访客本地运行只读 MCP 服务，不需要 API 密钥。/mcp/ 是接入说明页。仅支持远程 HTTP 的客户端无法直接连接该页面。
+- /api/v1/catalog.json 返回 games、prompts、playableAds 和 adReports。catalogUpdated 仅表示游戏与提示词快照更新时间，广告时间见各条 period。没有授权正文的提示词只返回索引和原帖链接。转载时请保留作者、来源并遵循 about/ 中的许可。
+- search_games、search_prompts、list_playable_ads 和 list_ad_reports 支持 q（空格分隔，全部匹配）、offset 和 limit（默认 10，最多 50）。下一页使用 nextOffset，空值表示已到末页。广告可以用 market 筛选“国内”或“海外”，用 media 筛选 video、bilibili 或 gif。image 返回截图网址，mediaUrl 返回原始素材链接，sourceUrl 指向投放数据来源。get_item 接受列表返回的 id。进程内按需缓存公开快照 5 分钟。
+- npm run dev 和 npm run build 会先运行 npm run pack:mcp，将 mcp/server.mjs 和包描述打包到 public/。修改服务代码后同步更新包和服务版本，重新构建并复制新配置。仅修改数据无需重新配置。调试时可直接使用 node mcp/server.mjs http://localhost:4321/api/v1/catalog.json，通过标准输入输出与客户端通信。自定义部署需在构建时设置包含子路径的 SITE_URL。
+
+
+### 广告素材每日更新
+
+[数据源核查与接口接入条件](docs/ad-sources.md)
+
+定时和手动工作流先运行 npm run sync:ads。每天北京时间 09:17 计划检查 [AppGrowing 国内报告](https://appgrowing.cn/report/)和[海外报告](https://appgrowing.net/report/)。对最新目录按游戏名和题材筛选，每个市场最多读取 8 份报告。data/ad-reports.json 只保存报告标题、市场、发布日期和原文链接。单个市场失败保留原列表，两个市场都失败时不覆盖快照。广告巡检失败不会中断原有构建。
+
+- 页面「近期投放报告」与 MCP 的 list_ad_reports 读取同一快照。日期按报告发布日展示。已有 1.1.0 配置需更新到 1.2.0 才能发现新工具。
+- data/cache/ad-review.json 记录报告内已明确链接的视频素材详情页和现有媒体链接的 HTTP 检查结果。GitHub Actions 单独保留 ad-review 构件 14 天，详情页可能需要登录。该清单不进网站和 MCP。HEAD 只检查响应状态和类型，不能验证完整播放、广告归属或投放效果。
+- 复核素材和游戏是否匹配、能否公开播放和分发、统计口径及有效时间后，再补充案例与截图。原始授权参数、临时签名、账号与密钥不写入网站或公开仓库。未开启消耗点数的 AppGrowing MCP 查询，也不自动复制第三方广告库内容或变更现有投放数字。

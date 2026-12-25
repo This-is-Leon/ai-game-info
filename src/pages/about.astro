@@ -40,28 +40,6 @@ import { games, prompts, toPublic as link } from "../lib/catalog";
     <p>
       试玩在原作者的网站打开。卡片画面取自游戏原站，部分作品沿用已有的识别截图。游戏、截图及提示词的权利归各自作者所有。外站内容可能变化，本站没有逐款验证完整流程。
     </p>
-    <h2>索引与授权</h2>
-    <p>
-      感谢{" "}
-      <a href="https://github.com/momozi1996/awesome-gpt-6.3-astra-games">
-        MOMOZI
-      </a>{" "}
-      提供的游戏清单与资料。列表及简介依照{" "}
-      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>{" "}
-      整理、改写和分类。补充线索来自 EvalCases 和公开的 GitHub
-      项目。可复制内容包括作者公开的复用模板与{" "}
-      <a href={link("eat-everything-license.txt")}>
-        Eat Everything 开发记录（MIT）
-      </a>
-      。
-    </p>
-    <p>
-      如需更正或移除作品，请在{" "}
-      <a href="https://github.com/This-is-Leon/ai-game-info/issues/new">
-        项目反馈页
-      </a>{" "}
-      提交作品链接和说明。
-    </p>
     {[games, prompts].map((group, i) => (
       <details>
         <summary>

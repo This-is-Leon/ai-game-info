@@ -2461,5 +2461,30 @@
     "reason": "checked",
     "score": 112,
     "taken": "2026-12-24T07:33:39.552Z"
+  },
+  "eval-opus-ec99cbaa1ac13c33": {
+    "url": "https://wolfyxbt.github.io/my-granpa-was-satoshi/",
+    "attempted": "2026-12-26T07:16:14.551Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "eval-astra-497661f4b727cad9": {
+    "url": "https://ligne-morte-arcade.openai.chatgpt.site",
+    "attempted": "2026-12-26T07:15:39.235Z",
+    "status": "review",
+    "reason": "mismatch"
+  },
+  "eval-opus-2f2b670723029f83": {
+    "url": "https://downhill-sf.pages.dev",
+    "attempted": "2026-12-26T07:16:21.311Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "eval-opus-a297f4e73c6d14b2": {
+    "url": "https://vkhrystych.dev/ideas/big-butt-skateboarding",
+    "attempted": "2026-12-26T07:16:21.445Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-26T07:16:21.445Z"
   }
 }

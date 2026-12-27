@@ -2486,5 +2486,23 @@
     "status": "ready",
     "reason": "frame-1",
     "taken": "2026-12-26T07:16:21.445Z"
+  },
+  "eval-opus-78ab6fc813d6d131": {
+    "url": "https://jerusalem3d.com/",
+    "attempted": "2026-12-27T07:10:22.646Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "eval-opus-7d8e2e3804e673ef": {
+    "url": "https://games.nicks.work/lisboa1755/",
+    "attempted": "2026-12-27T07:10:22.527Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "eval-astra-11942156c5ac360f": {
+    "url": "https://nathar-camels.7kim212.workers.dev/",
+    "attempted": "2026-12-27T07:10:25.840Z",
+    "status": "failed",
+    "reason": "blocked"
   }
 }

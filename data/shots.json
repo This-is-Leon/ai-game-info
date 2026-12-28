@@ -2504,5 +2504,82 @@
     "attempted": "2026-12-27T07:10:25.840Z",
     "status": "failed",
     "reason": "blocked"
+  },
+  "eval-opus-5e6b8ac33d5ff414": {
+    "url": "https://wrongwaychicken.ohscene.com",
+    "attempted": "2026-12-28T08:05:20.224Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c23-012": {
+    "url": "https://ambivra.net/games/opus-56/",
+    "attempted": "2026-12-28T08:04:45.613Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-28T08:04:45.613Z"
+  },
+  "c23-011": {
+    "url": "https://saltlight.veltor.space",
+    "attempted": "2026-12-28T08:05:28.425Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c23-008": {
+    "url": "https://cold-smoke-game.vercel.app",
+    "attempted": "2026-12-28T08:06:02.022Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c23-007": {
+    "url": "https://lag1r.github.io/verano-bay/",
+    "attempted": "2026-12-28T08:06:10.545Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c23-006": {
+    "url": "https://demolitionteamno7.web.app",
+    "attempted": "2026-12-28T08:06:05.464Z",
+    "status": "failed",
+    "reason": "blocked"
+  },
+  "c23-002": {
+    "url": "https://ambivra.net/games/astra-63/",
+    "attempted": "2026-12-28T08:06:12.964Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-28T08:06:12.964Z"
+  },
+  "c22-019": {
+    "url": "https://turbo-coast.veltor.space",
+    "attempted": "2026-12-28T08:06:18.346Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-28T08:06:18.346Z"
+  },
+  "c22-018": {
+    "url": "https://dimension-racer.leaflessmacaw256.chatgpt.site/",
+    "attempted": "2026-12-28T08:06:20.036Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-28T08:06:20.036Z"
+  },
+  "c22-017": {
+    "url": "https://endlessgamerealm.com",
+    "attempted": "2026-12-28T08:06:25.351Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c22-015": {
+    "url": "https://games.kaze.quest/lotus/",
+    "attempted": "2026-12-28T08:06:27.302Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-28T08:06:27.302Z"
+  },
+  "c22-014": {
+    "url": "https://r4hul-s3thi.github.io/semester-rush/",
+    "attempted": "2026-12-28T08:07:08.433Z",
+    "status": "review",
+    "reason": "quality"
   }
 }

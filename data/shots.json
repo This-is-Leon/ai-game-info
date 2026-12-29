@@ -2581,5 +2581,81 @@
     "attempted": "2026-12-28T08:07:08.433Z",
     "status": "review",
     "reason": "quality"
+  },
+  "eval-opus-144ba3ad06a237e3": {
+    "url": "https://stormfront-prompt.onrender.com/",
+    "attempted": "2026-12-29T08:19:33.971Z",
+    "status": "review",
+    "reason": "mismatch"
+  },
+  "eval-opus-4ebdde6f467ea005": {
+    "url": "https://playpulp.vercel.app",
+    "attempted": "2026-12-29T08:20:09.281Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "eval-astra-6a4d3dc95caca92d": {
+    "url": "https://remix.gg/g/belly-flop",
+    "attempted": "2026-12-29T08:19:41.594Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-29T08:19:41.594Z"
+  },
+  "c22-013": {
+    "url": "https://chetaslua.github.io/super-mario-realism/",
+    "attempted": "2026-12-29T08:20:23.705Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c22-012": {
+    "url": "https://haifengban.mark-bai.chatgpt.site",
+    "attempted": "2026-12-29T08:20:51.345Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c22-011": {
+    "url": "https://ashina-duel-arena.ornateearth16.chatgpt.site/",
+    "attempted": "2026-12-29T08:21:05.868Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c22-010": {
+    "url": "https://degen-kart.whiteboot8193.chatgpt.site",
+    "attempted": "2026-12-29T08:21:03.702Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "taken": "2026-12-29T08:21:03.702Z"
+  },
+  "c22-008": {
+    "url": "https://thunder-harbor.tidyeasel129.chatgpt.site/",
+    "attempted": "2026-12-29T08:21:07.227Z",
+    "status": "failed",
+    "reason": "blocked"
+  },
+  "c22-006": {
+    "url": "https://silenmare.harmoniousapex8.chatgpt.site",
+    "attempted": "2026-12-29T08:21:13.140Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c22-002": {
+    "url": "https://crimson-sovereign.unitedapron65.chatgpt.site/",
+    "attempted": "2026-12-29T08:21:14.599Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-29T08:21:14.599Z"
+  },
+  "c22-001": {
+    "url": "https://northstar-express-christmas-ride.broderick99.chatgpt.site/",
+    "attempted": "2026-12-29T08:21:20.883Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-29T08:21:20.883Z"
+  },
+  "c21-019": {
+    "url": "https://geojump-desi.the-pranav-gpt.chatgpt.site/",
+    "attempted": "2026-12-29T08:21:18.169Z",
+    "status": "failed",
+    "reason": "blocked"
   }
 }

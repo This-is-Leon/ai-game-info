@@ -2657,5 +2657,82 @@
     "attempted": "2026-12-29T08:21:18.169Z",
     "status": "failed",
     "reason": "blocked"
+  },
+  "eval-opus-c6131bdd48cb3671": {
+    "url": "https://www.lowburner.com/",
+    "attempted": "2026-12-30T07:54:27.487Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "eval-opus-17600fc832e901f8": {
+    "url": "https://skylines.pages.dev/",
+    "attempted": "2026-12-30T07:54:27.489Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "eval-opus-77dcd46c1961ddcb": {
+    "url": "https://ride-fall-line.vercel.app/",
+    "attempted": "2026-12-30T07:55:09.446Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c21-015": {
+    "url": "https://lillandbell.com",
+    "attempted": "2026-12-30T07:54:34.545Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-30T07:54:34.545Z"
+  },
+  "c21-014": {
+    "url": "https://70ki8suda.com/garden-city/",
+    "attempted": "2026-12-30T07:54:41.667Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c21-013": {
+    "url": "https://earthdice.sweeperdream.chatgpt.site",
+    "attempted": "2026-12-30T07:54:53.188Z",
+    "status": "ready",
+    "reason": "frame-2",
+    "taken": "2026-12-30T07:54:53.188Z"
+  },
+  "c21-012": {
+    "url": "https://kitecrash.com",
+    "attempted": "2026-12-30T07:55:01.151Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-30T07:55:01.151Z"
+  },
+  "c21-011": {
+    "url": "https://freefall-nyc.jaydavis.chatgpt.site",
+    "attempted": "2026-12-30T07:55:07.925Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-30T07:55:07.925Z"
+  },
+  "c21-008": {
+    "url": "https://Xn2rd.pages.dev",
+    "attempted": "2026-12-30T07:55:14.531Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-30T07:55:14.531Z"
+  },
+  "c21-006": {
+    "url": "https://ants-of-empire.vercel.app",
+    "attempted": "2026-12-30T07:55:16.132Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "eval-opus-d3fe296a88beb950": {
+    "url": "https://shibar-bites.netlify.app/",
+    "attempted": "2026-12-30T07:55:56.796Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "eval-astra-f38d9914c2e46af6": {
+    "url": "https://steel-crawlers.pages.dev/",
+    "attempted": "2026-12-30T07:55:58.518Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
   }
 }

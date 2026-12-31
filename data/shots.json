@@ -2734,5 +2734,79 @@
     "attempted": "2026-12-30T07:55:58.518Z",
     "status": "failed",
     "reason": "blank-or-loading"
+  },
+  "c25-009": {
+    "url": "https://www.wundr.fun/@goyush/knock-wood",
+    "attempted": "2026-12-31T07:57:49.801Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c25-007": {
+    "url": "https://bigal1486.github.io/timberline/",
+    "attempted": "2026-12-31T07:57:48.101Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c25-006": {
+    "url": "https://chayalex1.github.io/quiet-neighbor/",
+    "attempted": "2026-12-31T07:58:05.080Z",
+    "status": "ready",
+    "reason": "frame-3",
+    "taken": "2026-12-31T07:58:05.080Z"
+  },
+  "c25-005": {
+    "url": "https://breakline-7.vercel.app",
+    "attempted": "2026-12-31T07:57:52.837Z",
+    "status": "failed",
+    "reason": "blocked"
+  },
+  "c25-004": {
+    "url": "https://gta-hangzhou-v022.vercel.app",
+    "attempted": "2026-12-31T07:57:55.882Z",
+    "status": "failed",
+    "reason": "blocked"
+  },
+  "c25-002": {
+    "url": "https://luohua-phz.pages.dev",
+    "attempted": "2026-12-31T07:58:37.880Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c24-020": {
+    "url": "https://halcyon-circuit.pages.dev",
+    "attempted": "2026-12-31T07:58:47.269Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c24-018": {
+    "url": "https://mud-wheels.mindblown.ai",
+    "attempted": "2026-12-31T07:59:21.034Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c24-017": {
+    "url": "https://levelminustwo.vercel.app",
+    "attempted": "2026-12-31T07:59:29.114Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c24-015": {
+    "url": "https://hark-falls.vercel.app",
+    "attempted": "2026-12-31T08:00:02.927Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c24-014": {
+    "url": "https://yellow-shift-nyc.vercel.app",
+    "attempted": "2026-12-31T08:00:10.794Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "c24-013": {
+    "url": "https://throttle-ridge.vercel.app",
+    "attempted": "2026-12-31T08:00:09.858Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2026-12-31T08:00:09.858Z"
   }
 }

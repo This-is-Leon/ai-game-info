@@ -2808,5 +2808,82 @@
     "status": "ready",
     "reason": "frame-1",
     "taken": "2026-12-31T08:00:09.858Z"
+  },
+  "c24-009": {
+    "url": "https://3amgames.kote2.tokyo/en/g/demae/",
+    "attempted": "2027-01-01T08:13:21.272Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c24-008": {
+    "url": "https://dan.dev/chess/",
+    "attempted": "2027-01-01T08:13:25.675Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c24-007": {
+    "url": "https://tinygamer.io/game/mountain-bike-river-trail",
+    "attempted": "2027-01-01T08:13:27.869Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c24-005": {
+    "url": "https://thorsteingames.com/conquest",
+    "attempted": "2027-01-01T08:13:32.446Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c24-004": {
+    "url": "https://little-acre-orchard-reach.tansesame8.chatgpt.site/",
+    "attempted": "2027-01-01T08:14:10.072Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c24-003": {
+    "url": "https://crazygol.pages.dev",
+    "attempted": "2027-01-01T08:13:40.187Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2027-01-01T08:13:40.187Z"
+  },
+  "c24-002": {
+    "url": "https://rojineko.zokko.dev",
+    "attempted": "2027-01-01T08:13:47.051Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2027-01-01T08:13:47.051Z"
+  },
+  "c23-020": {
+    "url": "https://are-you-leaving.vercel.app",
+    "attempted": "2027-01-01T08:13:53.859Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2027-01-01T08:13:53.859Z"
+  },
+  "c23-019": {
+    "url": "https://max7.dev/games/no-air",
+    "attempted": "2027-01-01T08:14:00.822Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2027-01-01T08:14:00.822Z"
+  },
+  "c23-017": {
+    "url": "https://abhishekyadavz.github.io/GilliDanda/",
+    "attempted": "2027-01-01T08:14:43.453Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c23-016": {
+    "url": "https://heartgrove.vercel.app",
+    "attempted": "2027-01-01T08:14:16.755Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c23-015": {
+    "url": "https://coinstronauts-to-the-moon.luckycabin11.chatgpt.site/",
+    "attempted": "2027-01-01T08:14:23.987Z",
+    "status": "ready",
+    "reason": "frame-1",
+    "taken": "2027-01-01T08:14:23.987Z"
   }
 }

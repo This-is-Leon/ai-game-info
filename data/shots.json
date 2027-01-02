@@ -1122,7 +1122,7 @@
   },
   "c13-009": {
     "url": "https://liveblocks.io/examples/transport-game/nextjs-transport-game/preview?dub_id=0LbQPgV32izFpeC0",
-    "attempted": "2026-12-24T07:14:02.063Z",
+    "attempted": "2027-01-02T07:45:53.785Z",
     "status": "failed",
     "reason": "blank-or-loading"
   },
@@ -1245,7 +1245,7 @@
   },
   "c12-007": {
     "url": "https://super.firesilicon.com/arena",
-    "attempted": "2026-12-24T07:15:29.161Z",
+    "attempted": "2027-01-02T07:45:16.990Z",
     "status": "failed",
     "reason": "blocked"
   },
@@ -1455,7 +1455,7 @@
   },
   "c10-018": {
     "url": "https://mandato.g4oscloud.com/?jornada=b",
-    "attempted": "2026-12-24T07:18:11.036Z",
+    "attempted": "2027-01-02T07:45:58.829Z",
     "status": "failed",
     "reason": "blank-or-loading"
   },
@@ -1553,9 +1553,9 @@
   },
   "c9-015": {
     "url": "https://inkbloom.contenthornbill32.chatgpt.site/",
-    "attempted": "2026-12-24T07:19:42.135Z",
-    "status": "failed",
-    "reason": "blank-or-loading"
+    "attempted": "2027-01-02T07:46:36.076Z",
+    "status": "review",
+    "reason": "quality"
   },
   "c9-016": {
     "url": "https://paper-atlas-a-letter-home.andrewwaterworth366.chatgpt.site/",
@@ -1622,7 +1622,7 @@
   },
   "c8-020": {
     "url": "https://ryft.fun/games/mug9nw-midtown-mayhem",
-    "attempted": "2026-12-24T07:20:44.233Z",
+    "attempted": "2027-01-02T07:45:59.150Z",
     "status": "failed",
     "reason": "HTTP 403"
   },
@@ -1743,7 +1743,7 @@
   },
   "c7-015": {
     "url": "https://emerald-fable-f7hd.here.now/",
-    "attempted": "2026-12-24T07:22:24.305Z",
+    "attempted": "2027-01-02T07:45:59.501Z",
     "status": "failed",
     "reason": "HTTP 404"
   },
@@ -1772,15 +1772,15 @@
   },
   "c7-017": {
     "url": "https://app.usecrayon.ai/play/sol",
-    "attempted": "2026-12-24T07:23:01.484Z",
-    "status": "failed",
-    "reason": "blank-or-loading"
+    "attempted": "2027-01-02T07:46:10.829Z",
+    "status": "review",
+    "reason": "quality"
   },
   "c7-018": {
     "url": "https://app.usecrayon.ai/play/asgard-sunwing",
-    "attempted": "2026-12-24T07:23:01.490Z",
-    "status": "failed",
-    "reason": "blank-or-loading"
+    "attempted": "2027-01-02T07:46:22.054Z",
+    "status": "review",
+    "reason": "quality"
   },
   "c7-014": {
     "url": "https://ashenpass.com/",
@@ -2885,5 +2885,29 @@
     "status": "ready",
     "reason": "frame-1",
     "taken": "2027-01-01T08:14:23.987Z"
+  },
+  "c23-014": {
+    "url": "https://patch.gg/games/tannic-apolo/ashes-of-devotion-2",
+    "attempted": "2027-01-02T07:44:30.348Z",
+    "status": "review",
+    "reason": "quality"
+  },
+  "c23-013": {
+    "url": "https://afterviel.vercel.app",
+    "attempted": "2027-01-02T07:44:29.658Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "eval-opus-d6e508f9d9c31d05": {
+    "url": "https://games.melihkarakelle.com/skyfort/",
+    "attempted": "2027-01-02T07:45:11.665Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
+  },
+  "eval-opus-52ae75e6d5a0af27": {
+    "url": "https://shatterhog.com",
+    "attempted": "2027-01-02T07:45:13.804Z",
+    "status": "failed",
+    "reason": "blank-or-loading"
   }
 }
